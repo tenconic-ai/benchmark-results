@@ -15,8 +15,8 @@
 
 | 研究 | 报告结果 | 核查资料 |
 |---|---|---|
-| [雷诺 2022 · 卡车装载](renault-2022/) | C 组 50 个算例的加权成本均低于截至 2025 年 7 月 15 日所引公开表中的最低值。 | [结果表](renault-2022/renault.csv) · [比较程序](renault-2022/verify_renault.py) |
-| [Orange 2026 · 网络路由](orange-2026/) | 与评分器 1.3.0 重新计算的预选赛结果相比，X 组 12 个算例的负载向量均有改善。峰值负载均持平。 | [结果表](orange-2026/orange.csv) · [比较程序](orange-2026/verify_orange.py) |
+| [雷诺 2022 · 卡车装载](renault-2022/) | C 组 50 个算例的加权成本均低于截至 2025 年 7 月 15 日所引公开表中的最低值。 | [排行榜](https://tenconic-ai.github.io/benchmark-results/renault-2022/#zh) · [结果表](renault-2022/renault.csv) · [比较程序](renault-2022/verify_renault.py) |
+| [Orange 2026 · 网络路由](orange-2026/) | 与评分器 1.3.0 重新计算的预选赛结果相比，X 组 12 个算例的负载向量均有改善。峰值负载均持平。 | [排行榜](https://tenconic-ai.github.io/benchmark-results/orange-2026/#zh) · [结果表](orange-2026/orange.csv) · [比较程序](orange-2026/verify_orange.py) |
 
 Tenconic 已使用官方评分器对未公开的最终解重新评分。读者可核对参考值和计算过程。第三方尚未独立重新评分。本研究不涉及比赛排名或规定时限内的表现。
 
@@ -24,8 +24,8 @@ Tenconic 已使用官方评分器对未公开的最终解重新评分。读者�
 
 | 研究 | 报告结果 | 核查资料 |
 |---|---|---|
-| [用户记忆评估](memory-evaluation/) | 5 类基准共 11,107 道题。在有完整数据的 12 个系统中，两种加权方式下均排名第 2。 | [原始仓库](https://github.com/tenconic-ai/tenconic-memory-evaluation) · [排行榜](https://github.com/tenconic-ai/tenconic-memory-evaluation/blob/main/LEADERBOARD.md) |
-| [客户支持实验](memory-evidence/) | 在包含 16 个问题的本地实验中，相比 Chroma RAG K=12，每题平均输入词元数减少了 71.5%。 | [原始仓库](https://github.com/tenconic-ai/tenconic-memory-evidence) · [核查方法](https://github.com/tenconic-ai/tenconic-memory-evidence/blob/main/VERIFICATION.md) |
+| [用户记忆评估](memory-evaluation/) | 5 类基准共 11,107 道题。在有完整数据的 12 个系统中，两种加权方式下均排名第 2。 | [排行榜](https://tenconic-ai.github.io/benchmark-results/memory-evaluation/#zh) · [原始仓库](https://github.com/tenconic-ai/tenconic-memory-evaluation) · [排行榜](https://github.com/tenconic-ai/tenconic-memory-evaluation/blob/main/LEADERBOARD.md) |
+| [客户支持实验](memory-evidence/) | 在包含 16 个问题的本地实验中，相比 Chroma RAG K=12，每题平均输入词元数减少了 71.5%。 | [排行榜](https://tenconic-ai.github.io/benchmark-results/memory-evidence/#zh) · [原始仓库](https://github.com/tenconic-ai/tenconic-memory-evidence) · [核查方法](https://github.com/tenconic-ai/tenconic-memory-evidence/blob/main/VERIFICATION.md) |
 
 可通过原始仓库中的记录重新计算分数和测量值，无法据此重新运行引擎。原始记录、实验方法及许可说明由各仓库维护。
 

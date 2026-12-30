@@ -1,10 +1,14 @@
 # Renault · Truck loading, Set C
 
-[Open the live results](https://tenconic-ai.github.io/benchmark-results/renault-2022/) · [All studies](../README.md) · [Case results](renault.csv) · [Reviewer guide](REVIEW.md)
+[Open the interactive leaderboard](https://tenconic-ai.github.io/benchmark-results/renault-2022/) · [All studies](../README.md) · [Case results](renault.csv) · [Reviewer guide](REVIEW.md)
 
 Tenconic reported a lower weighted cost in all 50 cases against the cited public tables through 15 July 2025. The total fell from 354,934,739 to 352,575,129, a decrease of 0.6648%.
 
 Tenconic selected one plan per case after repeated searches with public information. The selection is dated 28 December 2026. Tenconic reran the official checker locally on 30 December. No independent review has been completed. These results do not establish a competition rank, timed performance, optimality or realized savings.
+
+## Leaderboard
+
+Compare total weighted costs for Tenconic and the five finalists with valid costs on all 50 Set C cases. Lower is better. This retrospective comparison uses different search conditions. Choose **Set C · points by team** to see all 15 finalists ranked by the sum of their published Set C points, including −1 for ERR and 0 for INF. Select a case to compare individual costs. The [final results workbook](https://roadef.org/challenge/2022/en/results_final_phase.xlsx) supplies the competition data.
 
 ## Worked example
 

@@ -1,0 +1,51 @@
+.board{--accent:#006a57;--tint:#eaf8f3;border:1px solid #cddce1;border-radius:12px;overflow:hidden;background:#fff;margin:20px 0 24px;box-shadow:0 3px 10px #102d4205;line-height:1.5}
+.board.memory{--accent:#1b5d92;--tint:#edf6ff}
+.board .board-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:18px 22px 0}
+.board h2{margin:0;font-size:21px;line-height:1.3;font-weight:700;color:#112d3e}
+.board .options{display:flex;flex-wrap:wrap;gap:8px;max-width:100%}
+.board select,.board input,.board button{font:inherit;font-size:14px;line-height:1.35;min-height:36px;padding:7px 11px;border:1px solid #bdd0d8;border-radius:6px;max-width:100%;min-width:0;background:#fff;color:#183647;cursor:pointer}
+.board select{font-weight:600}.board input{cursor:text;width:145px}.board button{font-weight:600;color:var(--accent)}
+.board button:hover,.board button:focus-visible{background:var(--tint)}
+.board :focus-visible{outline:3px solid #47acba;outline-offset:1px}
+.board .explanation{margin:0;padding:10px 22px 15px;font-size:14px;color:#486271;line-height:1.55}
+.board .caption{align-items:center;justify-content:space-between;gap:8px;display:flex;flex-wrap:wrap;color:var(--accent);background:var(--tint);padding:10px 22px;font-size:14px;border-top:1px solid #dae6ec}
+.board .caption b{font-size:16px;font-weight:690}.board .caption span{color:#395d69}
+.board .board-scroll{overflow-x:auto;overscroll-behavior-x:contain}
+.board table{font-size:14px;width:100%;white-space:nowrap;border-collapse:collapse;margin:0}
+.board table th,.board table td{padding:10px 15px;border:0;border-bottom:1px solid #e5ecef;text-align:right}
+.board table th{font-weight:600;font-size:13px;background:#f3f6f8;color:#3c5564}
+.board table td{font-weight:400;color:#19384c}
+.board table th:first-child,.board table td:first-child{padding-left:22px;text-align:center;width:65px;position:static;box-shadow:none;background:transparent}
+.board table th:first-child{background:#f3f6f8}
+.board table :is(td,th):nth-child(2){text-align:left;font-weight:640}
+.board table :is(td,th):last-child{padding-right:22px}
+.board td.focus{color:var(--accent);font-weight:700}
+.board tbody tr:hover{background:#f6fafb}
+.board tbody tr.own{background:var(--tint);box-shadow:inset 4px 0 var(--accent)}
+.board tbody tr.own td{font-weight:700;color:var(--accent)}
+.board .rank-top{color:var(--accent);font-weight:720}
+.board .footrow{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:12px 22px;font-size:13px;color:#486271}
+.board .footrow a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.board .footrow>div{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.board .board-scroll:focus-visible{outline-offset:-3px}
+.board [hidden]{display:none!important}
+.board .board-note{padding:0 22px 14px;color:#587080;font-size:13px;line-height:1.5}
+@media(max-width:760px){
+ .board .board-head{align-items:stretch;padding:15px 14px 0;flex-direction:column;gap:10px}
+ .board h2{font-size:19px}.board .options>*{flex:1 1 auto}
+ .board input{width:100px}.board .explanation{font-size:13px;padding:9px 14px 13px}
+ .board .caption{padding:10px 14px;gap:3px 8px;font-size:13px}.board .caption b{font-size:14px}
+ .board .footrow{padding:11px 14px}.board .board-note{padding:0 14px 12px}
+ .board table td,.board table th{padding:10px 11px;font-size:13px}
+ .board table :is(th,td):first-child{padding-left:10px;width:39px}
+ .board tr :is(th,td):nth-child(2){position:sticky;left:0;z-index:1;background:white;box-shadow:1px 0 0 #d9e3e9}
+ .board tr th:nth-child(2){background:#f3f6f8}.board tr.own td:nth-child(2){background:var(--tint)}
+ .board table :is(th,td):last-child{padding-right:14px}
+ .board table th{white-space:normal;line-height:1.3}
+ .board.memory table :is(th,td):nth-child(2){max-width:123px;white-space:normal;line-height:1.35}
+ .board.memory table th:nth-child(3){min-width:97px}
+ .board .board-scroll{scrollbar-width:thin}
+}
+.comparison-heading{margin:28px 0 0;font-size:20px;line-height:1.4}
+.board table{min-width:0}
+.board .board-head select{width:auto}

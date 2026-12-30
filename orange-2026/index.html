@@ -20,7 +20,8 @@ details{border-top:1px solid var(--border);padding:15px 23px 17px;background:#f9
 @media(max-width:780px){nav button{padding:14px;flex-direction:column;align-items:start;gap:7px}nav{gap:8px}nav strong{font-size:16px}nav small{font-size:12px}main{padding-top:22px}.brand small{display:none}#stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}#stats b{font-size:17px}.inset,details,.sources{padding:15px}.row{gap:9px}h2{font-size:19px}.count{font-size:23px}header>div{height:55px}.tools{justify-content:start;margin-top:16px}#filters{width:100%;order:2}input{width:calc(50% - 4px)}#sort{max-width:calc(50% - 4px)}#mode{max-width:100%}td,th{padding:10px 12px}td:first-child,th:first-child{position:sticky;left:0;background:#f3f7f8;padding:10px 12px;box-shadow:1px 0 #d9e2e5}.mobile{display:block;font-size:12px;margin-top:8px;color:#526571}table{font-size:14px}.status{font-size:13px}.lead,#note{font-size:14px}}
 #jump{font-weight:600;white-space:nowrap;margin-left:7px}.status{line-height:1.65}#verify{scroll-margin-top:90px}
 </style><link rel="stylesheet" href="../assets/header.css">
-<script src="../assets/language.js"></script></head>
+<script src="../assets/language.js"></script><link rel="stylesheet" href="../assets/standings.css">
+</head>
 <body><header class="mast"><div>
 <a class="local" id="wordmark" href="../index.html"><img alt="Tenconic AI" width="176" height="29" src="../assets/logo_TENCONIC_AI_black_transparent_4096.png"><span id="caption">Benchmark results</span></a>
 <div class="language-control">
@@ -31,8 +32,9 @@ details{border-top:1px solid var(--border);padding:15px 23px 17px;background:#f9
 <main><a id="home" style="display:inline-block;font-size:14px;margin-bottom:16px" href="../index.html"></a>
 <h1 id="title"></h1><p class="muted lead" id="lead"></p>
 <div class="status"><span id="status"></span> <a id="jump" href="#verify"></a></div>
-<div style="height:20px"></div>
-<section><div class="inset">
+
+<section id="leaderboard"></section>
+<section id="case-tables"><div class="inset">
 <div class="row"><h2 id="name"></h2><select id="mode"></select></div>
 <p id="note"></p><div id="stats"></div>
 <div class="tools"><span id="scope" aria-live="polite"></span><div id="filters"><input type="search" id="search"><select id="sort"></select></div><a id="csv" download>CSV ↓</a></div>
@@ -47,4 +49,7 @@ details{border-top:1px solid var(--border);padding:15px 23px 17px;background:#f9
 <script>
 const R=[],O=[{"case":"setX-01","team":"J156","peak":"0.388170","rank":"175","reference":"0.015990","tenconic":"0.015986","entries":"10368"},{"case":"setX-02","team":"J156","peak":"0.507563","rank":"169","reference":"0.003190","tenconic":"0.003189","entries":"33672"},{"case":"setX-03","team":"S53","peak":"0.564094","rank":"66","reference":"0.050996","tenconic":"0.050954","entries":"15120"},{"case":"setX-04","team":"S24","peak":"0.155222","rank":"49","reference":"0.063142","tenconic":"0.063140","entries":"19392"},{"case":"setX-05","team":"J50","peak":"0.014148","rank":"34","reference":"0.000048","tenconic":"0.000047","entries":"18144"},{"case":"setX-06","team":"S24","peak":"0.171777","rank":"236","reference":"0.000980","tenconic":"0.000979","entries":"20880"},{"case":"setX-07","team":"S33","peak":"0.116843","rank":"60","reference":"0.059015","tenconic":"0.058799","entries":"29328"},{"case":"setX-08","team":"S33","peak":"0.478858","rank":"299","reference":"0.002805","tenconic":"0.002804","entries":"47784"},{"case":"setX-09","team":"J156","peak":"0.237832","rank":"55","reference":"0.049288","tenconic":"0.049022","entries":"30264"},{"case":"setX-10","team":"S24","peak":"0.711159","rank":"104","reference":"0.000194","tenconic":"0.000191","entries":"31128"},{"case":"setX-11","team":"S33","peak":"0.035015","rank":"555","reference":"0.000520","tenconic":"0.000517","entries":"60432"},{"case":"setX-12","team":"S33","peak":"0.736852","rank":"297","reference":"0.001542","tenconic":"0.001541","entries":"53448"}];
 
-</script><script src="../optimization.js"></script></body></html>
+</script><script src="../optimization.js"></script>
+<script src="standings.js"></script>
+<script src="../assets/standings.js"></script>
+</body></html>

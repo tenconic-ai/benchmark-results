@@ -1,10 +1,14 @@
 # Orange · Network routing, Set X
 
-[Open the live results](https://tenconic-ai.github.io/benchmark-results/orange-2026/) · [All studies](../README.md) · [Case results](orange.csv) · [Reviewer guide](REVIEW.md)
+[Open the interactive leaderboard](https://tenconic-ai.github.io/benchmark-results/orange-2026/) · [All studies](../README.md) · [Case results](orange.csv) · [Reviewer guide](REVIEW.md)
 
 Tenconic reported a lower load at the first differing position in all 12 cases against the qualification results recalculated with checker 1.3.0. All peaks tied.
 
 Tenconic selected one plan per case after repeated searches with public information. The selection is dated 28 December 2026. Tenconic reran the official checker locally on 30 December. No independent review has been completed. These results do not establish a competition rank, timed performance, optimality or realized savings.
+
+## Leaderboard
+
+The [qualification table](https://gitlab.com/Orange-OpenSource/network-optimization-tools/challenge-roadef-2026/-/blob/main/qualification_results/readme.md) lists 73 teams. Choose **Qualification by case** for individual ranks, with invalid or infeasible entries excluded. Choose **Compare one case** to compare Tenconic with the best reference recalculated using checker 1.3.0. The comparison uses the first differing load and gives Tenconic no qualification points or official rank.
 
 ## Worked example
 
