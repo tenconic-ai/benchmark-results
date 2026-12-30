@@ -24,9 +24,9 @@
 
 | 연구 | 발표 결과 | 확인 자료 |
 |---|---|---|
-| [사용자 메모리 평가](memory-evaluation/) | 5종 벤치마크 11,107문항을 평가했습니다. 전체 항목을 갖춘 12개 시스템 중 두 가중 방식 모두 2위였습니다. | [리더보드](https://tenconic-ai.github.io/benchmark-results/memory-evaluation/#ko) · [원본 저장소](https://github.com/tenconic-ai/tenconic-memory-evaluation) · [순위표](https://github.com/tenconic-ai/tenconic-memory-evaluation/blob/main/LEADERBOARD.md) |
-| [고객지원 메모리 실험](memory-evidence/) | 질문 16개를 사용한 로컬 실험에서 Chroma RAG K=12 대비 질문당 평균 입력 토큰이 71.5% 줄었습니다. | [리더보드](https://tenconic-ai.github.io/benchmark-results/memory-evidence/#ko) · [원본 저장소](https://github.com/tenconic-ai/tenconic-memory-evidence) · [검산 방법](https://github.com/tenconic-ai/tenconic-memory-evidence/blob/main/VERIFICATION.md) |
+| [사용자 메모리 평가](memory-evaluation/) | 5종 벤치마크 11,107문항을 평가했습니다. 전체 항목을 갖춘 12개 시스템 중 두 가중 방식 모두 2위였습니다. | [리더보드](https://tenconic-ai.github.io/benchmark-results/memory-evaluation/#ko) · [검산 저장소](https://github.com/tenconic-ai/tenconic-memory-evaluation) · [순위표](https://github.com/tenconic-ai/tenconic-memory-evaluation/blob/main/LEADERBOARD.md) |
+| [고객지원 메모리 실험](memory-evidence/) | 질문 16개를 사용한 로컬 실험에서 Chroma RAG K=12 대비 질문당 평균 입력 토큰이 71.5% 줄었습니다. | [리더보드](https://tenconic-ai.github.io/benchmark-results/memory-evidence/#ko) · [검산 저장소](https://github.com/tenconic-ai/tenconic-memory-evidence) · [검산 방법](https://github.com/tenconic-ai/tenconic-memory-evidence/blob/main/VERIFICATION.md) |
 
-기존 저장소에서 저장된 점수와 측정값을 다시 계산할 수 있습니다. 엔진을 새로 실행하는 과정은 포함하지 않습니다. 원본 기록, 측정 방법, 이용 조건은 해당 저장소에 있습니다.
+검산 저장소에서 저장된 점수와 측정값을 다시 계산할 수 있습니다. 엔진을 새로 실행하는 과정은 포함하지 않습니다. 공개된 수치 기록과 측정 방법은 해당 저장소에 있습니다.
 
 폴더 전체를 내려받아 `index.html`을 열면 영어로 시작합니다. 오른쪽 위에서 한국어, 중국어 간체, 일본어도 선택할 수 있습니다.

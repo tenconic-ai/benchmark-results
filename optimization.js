@@ -68,7 +68,7 @@ function render(){
 function renderRows(){
  const t=copy[window.currentLanguage()];
  const query=$('search').value.trim().toLowerCase();
- const list=(renault?R:O).filter(row=>(row.case+' '+(row.team||'')).toLowerCase().includes(query));
+ const list=(renault?R:O).filter(row=>(row.case+' '+(row.team?window.benchmarkTeam.describe(row.team):'')).toLowerCase().includes(query));
  const sort=$('sort').value;
  if(sort==='percent-high')list.sort((a,b)=>percent(b)-percent(a));
  if(sort==='percent-low')list.sort((a,b)=>percent(a)-percent(b));
@@ -79,9 +79,14 @@ function renderRows(){
  const maxPercent=renault?Math.max(...R.map(percent)):0;
  $('rows').innerHTML=list.map(row=>{
   const sourceId=finalBaseline?'final':row.source;
-  const cells=renault?[row.case,fmt(reference(row)),fmt(row.tenconic),fmt(reference(row)-row.tenconic),'<div class="numb"><i class="bar" aria-hidden="true"><i style="width:'+Math.max(0,100*percent(row)/maxPercent)+'%"></i></i><span>'+percent(row).toFixed(4)+'%</span></div>',link(sources[sourceId],sourceId==='final'?t.finalShort:sourceId)]:[row.case,row.team,decimal(row.peak),fmt(row.rank),decimal(row.reference),decimal(row.tenconic),fmt(row.entries)];
+  const cells=renault?[row.case,fmt(reference(row)),fmt(row.tenconic),fmt(reference(row)-row.tenconic),'<div class="numb"><i class="bar" aria-hidden="true"><i style="width:'+Math.max(0,100*percent(row)/maxPercent)+'%"></i></i><span>'+percent(row).toFixed(4)+'%</span></div>',link(sources[sourceId],sourceId==='final'?t.finalShort:sourceId)]:[row.case,'',decimal(row.peak),fmt(row.rank),decimal(row.reference),decimal(row.tenconic),fmt(row.entries)];
   return '<tr>'+cells.map((value,index)=>'<td'+(index===(renault?2:5)?' class="a"':'')+'>'+value+'</td>').join('')+'</tr>';
  }).join('')||'<tr><td colspan="'+(renault?6:7)+'">'+t.noMatch+'</td></tr>';
+ if(!renault)list.forEach((row,i)=>{
+   const cell=$('rows').rows[i].cells[1];
+   cell.className='identity';
+   cell.append(window.benchmarkTeam.teamLabel(row.team,true));
+ });
 }
 
 $('jump').onclick=event=>{

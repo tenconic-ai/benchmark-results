@@ -9,7 +9,33 @@
     board:['Leaderboard','리더보드','排行榜','リーダーボード'],
     rank:['Rank','순위','排名','順位'],
     approach:['System','시스템','系统','システム'],
-    team:['Team ID','팀 번호','队伍编号','チームID'],
+    team:['Team and affiliation','팀과 소속','队伍与所属机构','チームと所属'],
+    official:['Official final','공식 결선','正式决赛','公式決勝'],
+    officialQual:['Qualification','공식 예선','正式预选赛','公式予選'],
+    latest:['Latest cited records','최근 공개 기록','最新引用记录','直近の公開記録'],
+    revised:['Recalculated records','재채점 공개 기록','重算后的公开记录','再採点の公開記録'],
+    vs:['Tenconic comparison','텐코닉 비교','Tenconic 对比','Tenconicとの比較'],
+    category:['Record type','기록 유형','记录类别','記録の種類'],
+    rosters:['Team directory','참가팀 명단','参赛队伍','参加チーム一覧'],
+    allFinal:['Overall · 15 finalists','종합 · 결선 15개 팀','总排名 · 15 支决赛队伍','総合 · 決勝15チーム'],
+    renOfficial:['The official final ranking includes all final cases. Choose Set C points for the 50 cases studied here. Affiliations follow the event roster.','주최 측이 발표한 결선 전체 순위입니다. 이번 연구의 50개 과제만 보려면 C 세트 점수를 선택하세요. 소속은 대회 참가 명단 기준입니다.','主办方公布的决赛总排名涵盖全部决赛题目。选择 C 组积分可查看本研究的 50 个算例。所属机构以参赛名册为准。','主催者が公表した決勝全体の順位です。今回の50問に限る場合はCセットの得点を選択してください。所属は大会の参加者名簿に基づきます。'],
+    rTimeline:['Each row compares the lowest final cost with the lowest value in the cited updates. The June 2024 table credits teams. July 2025 entries identify the reporting account. Five final records remain unchanged.','결선 최저 비용과 후속 공개표까지 확인한 최저 비용을 나란히 표시합니다. 2024년 6월 표는 기록을 낸 팀, 2025년 7월 글은 결과를 발표한 계정을 표시합니다. 5개 과제는 결선 기록이 유지됐습니다.','逐项对照决赛最低成本与后续公开表中的最低值。2024 年 6 月的表格列出队伍，2025 年 7 月的帖子列出发布账户。5 个算例仍沿用决赛记录。','決勝の最低費用とその後の公開表で確認した最低費用を比較します。2024年6月はチーム、2025年7月は発表アカウントを掲載します。5問は決勝記録のままです。'],
+    oTimeline:['The recalculated vectors name different teams on setX-03 and setX-04. Each cell shows the best team and its peak load. The full sorted vector decides the result. The qualification points remain separate.','재채점 후 setX-03과 setX-04의 최고 팀이 달라졌습니다. 각 시점의 최고 팀과 최대 부하를 표시합니다. 우열은 정렬된 전체 벡터로 판정하며 예선 점수와 구분합니다.','重算后 setX-03 和 setX-04 的最佳队伍发生变化。表中列出最佳队伍及峰值负载，实际比较使用排序后的完整向量。预选赛积分单列。','再採点でsetX-03とsetX-04の最上位チームが変わりました。各時点の最上位チームと最大負荷を示します。判定は並べ替えた全ベクトルで行い、予選得点とは分けています。'],
+    unchanged:['Final record retained','결선 기록 유지','沿用决赛记录','決勝記録を維持'],
+    cId:['Case','과제','算例','問題'],
+    finTeam:['Final · best team','결선 최고 팀','决赛最佳队伍','決勝の最上位'],
+    finCost:['Final cost','결선 비용','决赛成本','決勝費用'],
+    newCost:['Cited best','공개 최저','公开最低值','公開最低費用'],
+    credit:['Team or reporting account','기록 팀 또는 발표 계정','队伍或发布账户','チーム・発表者'],
+    oBefore:['Qualification · Oct 2026','예선 · 2026년 10월','预选赛 · 2026年10月','予選 · 2026年10月'],
+    oAfter:['Checker 1.3.0 · 17 Nov 2026','채점기 1.3.0 · 2026년 11월 17일','评分器 1.3.0 · 2026年11月17日','採点ツール1.3.0 · 2026年11月17日'],
+    peak:['Peak','최대 부하','峰值','最大負荷'],
+    july:['15 Jul 2025','2025년 7월 15일','2025年7月15日','2025年7月15日'],
+    june:['6 Jun 2024','2024년 6월 6일','2024年6月6日','2024年6月6日'],
+    dates:['Source date','출처 날짜','来源日期','出典日'],
+    finalTotal:['Sum of final minima','결선 과제별 최저 합계','决赛最低值之和','決勝の最低費用合計'],
+    citedTotal:['Sum of cited minima','최근 공개 최저 합계','所引最低值之和','公開最低費用合計'],
+    originals:['Original vectors','예선 원본','原始向量','予選の原表'],
     points:['Points','점수','积分','ポイント'],
     scored:['Valid cases','유효 과제','有效算例','有効な解'],
     best:['First places','1위 과제','第一名次数','1位の数'],
@@ -20,8 +46,8 @@
     equal:['Equal weight per benchmark','벤치마크 동일 가중','各基准等权','ベンチマーク均等加重'],
     top:['Show fewer','접기','收起','閉じる'],
     all:['View all','전체 보기','查看全部','すべて表示'],
-    search:['Find team ID','팀 번호 검색','搜索队伍编号','チームIDで検索'],
-    blank:['No matching team','일치하는 팀이 없습니다','未找到该队伍','一致するチームがありません'],
+    search:['Team, ID or country','팀명·번호·국가 검색','搜索队伍、编号或国家','チーム・ID・国で検索'],
+    blank:['No matches','검색 결과가 없습니다','没有匹配项','該当なし'],
     mem:['Overall scores combine different metrics. Peer results come from the 8 October 2026 OmniMemEval snapshot. Tenconic scores come from its saved evaluations. Systems were evaluated separately.','종합 점수는 서로 다른 지표를 합산한 값입니다. 다른 시스템은 2026년 10월 8일자 OmniMemEval 공개표, 텐코닉은 저장된 평가 기록을 사용했습니다. 각 시스템은 별도로 평가됐습니다.','综合分数汇总了不同指标。其他系统采用 2026 年 10 月 8 日的 OmniMemEval 公开数据，Tenconic 采用已保存的评估记录。各系统分别接受评估。','総合スコアは異なる指標の集計です。他システムは2026年10月8日のOmniMemEval公開値、Tenconicは保存済みの評価記録を使用しています。各システムは個別に評価されました。'],
     memFull:['All six panels required · 11,107 questions','6개 항목을 모두 갖춘 시스템 · 11,107문항','须有全部六项结果 · 11,107 道题','全6項目がそろうシステム · 11,107問'],
     memPanel:['Systems with a reported score · 0–100 scale','점수가 공개된 시스템 · 100점 환산','仅列有得分的系统 · 百分制','公開スコアのあるシステム · 100点換算'],
@@ -42,13 +68,13 @@
     caseCost:['Case comparison · Only numeric final costs and Tenconic’s later plan are ranked. The published post-challenge best appears as a reference below.','과제별 자체 비교입니다. 결선에서 비용이 산출된 팀과 텐코닉의 사후 연구 결과를 비용순으로 정렬했습니다. 사후 공개 최저는 아래에 별도로 표시합니다.','按成本排列决赛中有有效成本的队伍和 Tenconic 赛后方案。赛后公开最低值另列于下方。','決勝で有効な費用を得たチームとTenconicの事後研究を費用順に比較します。公開最低値は別に示します。'],
     cost:['Weighted cost','가중비용','加权成本','加重コスト'],
     period:['Setting','평가 조건','评估条件','評価条件'],
-    final:['2022 final','2022 결선','2022 决赛','2022年決勝'],
+    final:['Challenge final','대회 결선','大赛决赛','大会決勝'],
     later:['Post-event study','사후 연구','赛后研究','大会後の研究'],
     independent:['Tenconic comparison only. Timing and search conditions differ. This ranking has no competition standing.','실행 시간과 탐색 조건이 다른 결과를 텐코닉이 비교한 순위입니다. 대회 공식 순위와 구분됩니다.','Tenconic 自制排名。运行时间和搜索条件不同，不能视为正式比赛名次。','実行時間と探索条件の異なる結果をTenconicが比較した順位です。大会の公式順位とは異なります。'],
     ref:['Lowest cited cost through 15 July 2025','2025년 7월 15일까지 인용한 최저 비용','截至 2025 年 7 月 15 日的最低参考成本','2025年7月15日までの参照最低費用'],
     refSum:['Sum of cited case minima through 15 July 2025','2025년 7월 15일까지 인용한 과제별 최저 비용의 합','截至 2025 年 7 月 15 日各算例最低参考成本之和','2025年7月15日までの問題別の参照最低費用の合計'],
     qualification:['Qualification · 73 teams','예선 · 73개 팀','预选赛 · 73 支队伍','予選 · 73チーム'],
-    original:['Published qualification standings. The points come from the original competition. The 1.3.0 comparison below uses separately recalculated reference vectors.','주최 측이 발표한 예선 순위와 당시 점수입니다. 아래의 1.3.0 비교는 별도로 재집계한 기준 벡터를 사용합니다.','这是主办方公布的预选赛排名和原始积分。下方的 1.3.0 比较采用另行重算的参考向量。','主催者が発表した予選順位と当時の得点です。下の1.3.0比較では別途再集計された参照ベクトルを使います。'],
+    original:['Official qualification points from October 2026. Recalculated records show the November update. The organizers have yet to publish final results.','2026년 10월에 발표한 공식 예선 점수입니다. 11월 갱신분은 재채점 공개 기록에서 볼 수 있습니다. 결선 결과는 아직 발표되지 않았습니다.','2026 年 10 月的官方预选赛积分。11 月的更新见重算后的公开记录。决赛结果尚未公布。','2026年10月発表の公式予選得点です。11月の更新は再採点の公開記録に掲載しています。決勝結果はまだ発表されていません。'],
     outside:['Tenconic’s post-event study is excluded from these standings.','텐코닉의 사후 연구 결과는 이 순위에서 제외했습니다.','本排名不包含 Tenconic 的赛后研究。','Tenconicの事後研究はこの順位に含まれません。'],
     pair:['Two-plan comparison using checker 1.3.0. All earlier loads tie. The smaller value at the first difference wins. This does not assign a 73-team rank.','채점기 1.3.0 기준으로 두 안을 비교했습니다. 앞선 부하값은 모두 같고 첫 차이에서 낮은 쪽이 우세합니다. 73개 팀 전체의 순위는 산정하지 않습니다.','按评分器 1.3.0 比较两种方案。此前的负载值相等，首个差异处较低者胜出。此比较不赋予 73 队总排名。','採点ツール1.3.0で2案を比較します。それ以前は同値で、最初に異なる位置で小さい方が上位です。73チーム中の順位は算出しません。'],
     load:['Load at first difference','첫 차이 부하값','首个差异处的负载','最初の相違点の負荷'],
@@ -95,32 +121,84 @@
   }
   const price = n=>n.toLocaleString('en-US');
   const own = 'Tenconic';
+  const countryNames = new Map();
+  function countryName(code) {
+    const lang=window.currentLanguage();
+    if(!countryNames.has(lang))countryNames.set(lang,new Intl.DisplayNames([lang],{type:'region'}));
+    return countryNames.get(lang).of(code);
+  }
+  const profile=id=>data.profiles?.[id];
+  function describe(id){
+    const p=profile(id);
+    return p?[id,p.label,p.country.map(countryName).join(', '),p.members||''].join(' '):id;
+  }
+  function teamLabel(id,compact=false){
+    const p=profile(id);
+    if(!p)return el('span',id);
+    const name=el('span',undefined,'team-label');
+    name.append(el('b',p.label),el('small',id+' · '+p.country.map(countryName).join(', ')));
+    if(p.members && !compact)name.append(el('small',p.members,'members'));
+    return name;
+  }
+  if(opt)window.benchmarkTeam={describe,teamLabel};
+  const directory='https://roadef.org/challenge/2022/en/participants.php';
+  const finalResults='https://roadef.org/challenge/2022/en/finalresult.php';
+  const updates='https://github.com/renault-iaa/challenge-roadef-2022/issues/52#issuecomment-';
+  const tabs=el('div',undefined,'record-tabs'),tabButtons=[];
+  const categories=ren?['official','latest','vs']:['officialQual','revised','vs'];
+  function viewIndex(){
+    if(mode==='latest')return 1;
+    if(ren)return mode==='official'||mode==='points'?0:2;
+    return mode==='teams'||mode.startsWith('q-')?0:2;
+  }
+  function change(next){
+    mode=next;search.value='';expanded=false;wrap.scrollLeft=0;
+    makeOptions();render();
+  }
+  if(opt){
+    tabs.setAttribute('role','group');
+    categories.forEach((k,i)=>{
+      const button=el('button');button.type='button';
+      button.addEventListener('click',()=>change((ren?['official','latest','teams']:['teams','latest',O[0].case])[i]));
+      tabButtons.push(button);tabs.append(button);
+    });
+  }
   const select=el('select'),search=el('input'),head=el('div',undefined,'board-head');
   const heading=el('h2'),options=el('div',undefined,'options'),explain=el('p',undefined,'explanation');
   const caption=el('div',undefined,'caption'),wrap=el('div',undefined,'board-scroll'),table=el('table');
   const footer=el('div',undefined,'footrow'),note=el('p',undefined,'board-note');
   const count=el('span'),toggle=el('button'),links=el('div');
-  let mode=opt?'teams':kind==='support'?'quality':'questions', expanded=false;
+  let mode=opt?(ren?'official':'teams'):kind==='support'?'quality':'questions', expanded=false;
   node.classList.add('board',opt?'optimization-board':'memory');
-  search.type='search';search.maxLength=18;
+  search.type='search';search.maxLength=125;
   options.append(select); if(opt)options.append(search);
   head.append(heading,options);wrap.append(table);wrap.tabIndex=0;
   const control=el('div');control.append(count,toggle);footer.append(control,links);
   toggle.type='button';count.setAttribute('aria-live','polite');
-  node.append(head,explain,caption,wrap,footer,note);
+  node.append(head);
+  if(opt)node.append(tabs);
+  node.append(explain,caption,wrap,footer,note);
   const line=(summary,desc)=>caption.replaceChildren(el('b',summary),el('span',desc));
   function makeOptions(){
     const option=(parent,value,label)=>{const opt=el('option',label);opt.value=value;parent.append(opt);};
     select.replaceChildren();
     if(opt){
-      option(select,'teams',t(ren?'renFull':'qualification'));
-      if(ren)option(select,'points',t('renPoints'));
-      const group=el('optgroup');group.label=t('casePick');
-      (ren?R:O).forEach(r=>option(group,r.case,t('casePick')+' · '+r.case)); select.append(group);
-      if(orange){
-        const qual=el('optgroup');qual.label=t('qualCases');
-        O.forEach(r=>option(qual,'q-'+r.case,t('qualCases')+' · '+r.case));
-        select.append(qual);
+      const view=viewIndex();
+      select.hidden=view===1;
+      if(view===0){
+        if(ren){
+          option(select,'official',t('allFinal'));
+          option(select,'points',t('renPoints'));
+        }else{
+          option(select,'teams',t('qualification'));
+          const qual=el('optgroup');qual.label=t('qualCases');
+          O.forEach(r=>option(qual,'q-'+r.case,t('qualCases')+' · '+r.case));
+          select.append(qual);
+        }
+      }else if(view===2){
+        if(ren)option(select,'teams',t('renFull'));
+        const group=el('optgroup');group.label=t('casePick');
+        (ren?R:O).forEach(r=>option(group,r.case,t('casePick')+' · '+r.case));select.append(group);
       }
     } else if(kind==='evaluation') {
       option(select,'questions',t('question'));option(select,'equal',t('equal'));
@@ -138,7 +216,30 @@
       select.lang=document.documentElement.lang;
     }
     let columns, rows, intro, detail='', emphasis=2, src=source[kind];
-    if(kind==='evaluation'){
+    const history=opt && mode==='latest';
+    if(opt){
+      tabs.setAttribute('aria-label',t('category'));
+      tabButtons.forEach((b,i)=>{b.textContent=t(categories[i]);b.setAttribute('aria-pressed',String(i===viewIndex()));});
+      table.classList.toggle('history',history);
+    }
+    if(history && ren){
+      columns=['cId','finTeam','finCost','credit','newCost','dates'];emphasis=4;
+      rows=R.map((r,i)=>{
+        const winners=data.teams.filter(v=>v[4][i]===Number(r.final)).map(v=>v[0]);
+        return [r.case,winners,price(Number(r.final)),data.post[r.case]||t('unchanged'),price(Number(r.reference)),r.source==='final'?t('final'):r.source];
+      });
+      intro=t('rTimeline');
+      line(t('finalTotal')+' · '+price(R.reduce((s,r)=>s+Number(r.final),0)),t('citedTotal')+' · '+price(R.reduce((s,r)=>s+Number(r.reference),0)));
+      src=finalResults;
+    }else if(history){
+      columns=['cId','oBefore','peak','oAfter','peak'];emphasis=4;
+      rows=O.map(r=>[r.case,data.original[r.case][0],data.original[r.case][1].toFixed(6),r.team,Number(r.peak).toFixed(6)]);
+      line(t('oBefore'),t('oAfter'));intro=t('oTimeline');
+      src=source.orange.replace('readme.md','loads_vector.csv.checker1.3.0');
+    }else if(ren && mode==='official'){
+      columns=['rank','team','points'];rows=data.overall;
+      intro=t('renOfficial');line(t('allFinal'),t('outside'));src=finalResults;
+    }else if(kind==='evaluation'){
       const results=data.boards[mode];
       const us=results.find(item=>item[0]===own);
       const panel=Object.hasOwn(panels,mode);
@@ -161,13 +262,13 @@
     }else if(ren && mode==='points'){
       rows=ranks(data.teams.map(([id,pts,valid,best])=>[id,pts,valid+'/50',best]),1,true);
       columns=['rank','team','points','scored','best'];intro=t('renPtsNote');
-      line(own+' · '+t('follow')+' · 50 / 50 '+t('cases'),t('outside'));
+      line(t('renPoints'),t('outside'));
     }else if(ren){
       const whole=mode==='teams',i=data.ids.indexOf(mode);
       const scores=data.teams.filter(r=>whole?r[2]===50:Number.isFinite(r[4][i]))
         .map(r=>[r[0],whole?r[4].reduce((s,n)=>s+n,0):r[4][i],t('final')]);
       const value=whole?R.reduce((s,r)=>s+Number(r.tenconic),0):Number(R[i].tenconic);
-      scores.push([own,value,t('later')]);columns=['rank','approach','cost','period'];
+      scores.push([own,value,t('later')]);columns=['rank','team','cost','period'];
       rows=ranks(scores,1).map(([rank,id,cost,period])=>[rank,id,price(cost),period]);
       const ref=whole?R.reduce((s,r)=>s+Number(r.reference),0):Number(R[i].reference);
       line(own+' · '+price(value),t(whole?'refSum':'ref')+' · '+price(ref));
@@ -175,7 +276,7 @@
     }else if(mode==='teams'){
       columns=['rank','team','points','best','scored'];
       rows=data.teams.map(([id,rank,pts,best,valid])=>[rank,id,pts,best,valid+'/12']);
-      intro=t('original');line(own+' · '+t('follow')+' · 12 / 12 '+t('cases'),t('outside'));
+      intro=t('original');line(t('oBefore')+' · 73',t('outside'));
     }else if(mode.startsWith('q-')){
       const id=mode.slice(2),idx=O.findIndex(v=>v.case===id);
       columns=['rank','team','points','overall'];
@@ -187,24 +288,31 @@
     }else{
       const r=O.find(v=>v.case===mode);
       src=src.replace('readme.md','loads_vector.csv.checker1.3.0');
-      columns=['rank','approach','load','period'];
+      columns=['rank','team','load','period'];
       rows=ranks([[own,Number(r.tenconic),t('later')],[r.team,Number(r.reference),t('pub')]],1)
         .map(([rank,id,val,label])=>[rank,id,val.toFixed(6),label]);
       intro=t('pair');line(mode,t('position')+' · '+r.rank+' / '+price(Number(r.entries)));
     }
     explain.textContent=intro;note.hidden=!detail;note.textContent=detail;
-    search.hidden=!opt || rows.length<=6;
+    search.hidden=!opt || rows.length<6;
     const thead=el('thead'),h=el('tr');
     for(const key of columns){const th=el('th',t(key));th.scope='col';h.append(th);}
     thead.append(h);
     const match=search.hidden?'':search.value.trim().toLowerCase();
-    const filtered=rows.filter(row=>row[1].toLowerCase().includes(match));
+    const filtered=rows.filter(row=>!match||(history?[row[0],row[1],row[3]]:[row[1]]).flat().map(describe).join(' ').toLowerCase().includes(match));
     const limited=!expanded && !match && filtered.length>8;
     const visible=limited?filtered.slice(0,8):filtered;
     const body=el('tbody');
     visible.forEach(row=>{
       const tr=el('tr');if(row[1]===own)tr.className='own';
-      row.forEach((value,i)=>tr.append(el('td',value,i===emphasis?'focus':i===0&&value<=3?'rank-top':'')));
+      row.forEach((value,i)=>{
+        const td=el('td',undefined,i===emphasis?'focus':i===0&&value<=3?'rank-top':'');
+        if(opt&&(i===1||(history&&i===3))){
+          td.classList.add('identity');
+          for(const id of [value].flat())td.append(teamLabel(id,history));
+        }else td.textContent=value;
+        tr.append(td);
+      });
       body.append(tr);
     });
     if(!visible.length){const tr=el('tr'),td=el('td',t('blank'));td.colSpan=columns.length;tr.append(td);body.append(tr);}
@@ -214,12 +322,19 @@
     toggle.setAttribute('aria-expanded',String(expanded));toggle.textContent=t(expanded?'top':'all');
     links.replaceChildren(namedLink(t('source')+' ↗',src));
     if(opt){
+      if(ren){
+        links.append(namedLink(t('rosters')+' ↗',directory));
+        if(history)links.append(namedLink(t('june')+' ↗',updates+'2152275336'),namedLink(t('july')+' ↗',updates+'3073063348'));
+      }else if(history || viewIndex()===2){
+        links.append(namedLink(t('rosters')+' ↗',source.orange));
+        if(history)links.append(namedLink(t('originals')+' ↗',source.orange.replace('readme.md','loads_vector.csv')));
+      }
       const go=namedLink(t('compare'),'#case-tables');
       go.addEventListener('click',e=>{e.preventDefault();document.getElementById('case-tables').scrollIntoView({block:'start'});});
       links.append(go);
     }
   }
-  select.addEventListener('change',()=>{mode=select.value;search.value='';expanded=false;wrap.scrollLeft=0;render();});
+  select.addEventListener('change',()=>change(select.value));
   search.addEventListener('input',render);
   toggle.addEventListener('click',()=>{expanded=!expanded;render();if(!expanded)node.scrollIntoView({block:'start'});});
   document.addEventListener('languagechange',render);

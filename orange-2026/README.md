@@ -8,7 +8,9 @@ Tenconic selected one plan per case after repeated searches with public informat
 
 ## Leaderboard
 
-The [qualification table](https://gitlab.com/Orange-OpenSource/network-optimization-tools/challenge-roadef-2026/-/blob/main/qualification_results/readme.md) lists 73 teams. Choose **Qualification by case** for individual ranks, with invalid or infeasible entries excluded. Choose **Compare one case** to compare Tenconic with the best reference recalculated using checker 1.3.0. The comparison uses the first differing load and gives Tenconic no qualification points or official rank.
+The [qualification table](https://gitlab.com/Orange-OpenSource/network-optimization-tools/challenge-roadef-2026/-/blob/main/qualification_results/readme.md) lists 73 teams with public affiliations or participant names from the October 2026 standings. The [organizers’ schedule](https://gitlab.com/Orange-OpenSource/network-optimization-tools/challenge-roadef-2026/-/blob/main/README.md) places the final in 2027. **Recalculated records** shows the original best team and peak alongside the 17 November 2026 update. The listed teams changed for setX-03 and setX-04. Rankings depend on all entries in the load vector, even when the peaks tie.
+
+Choose **Qualification by case** for individual ranks, with invalid or infeasible entries excluded. Open **Tenconic comparison** and choose a case to compare Tenconic with the best reference recalculated using checker 1.3.0. The comparison uses the first differing load and gives Tenconic no qualification points or official rank.
 
 ## Worked example
 

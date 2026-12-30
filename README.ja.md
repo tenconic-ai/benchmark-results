@@ -24,9 +24,9 @@
 
 | 研究 | 報告された結果 | 確認用の資料 |
 |---|---|---|
-| [ユーザーメモリ評価](memory-evaluation/) | 5種類のベンチマークで計11,107問を評価しました。全項目がそろう12システム中、2通りの集計でいずれも2位でした。 | [リーダーボード](https://tenconic-ai.github.io/benchmark-results/memory-evaluation/#ja) · [元のリポジトリ](https://github.com/tenconic-ai/tenconic-memory-evaluation) · [ランキング](https://github.com/tenconic-ai/tenconic-memory-evaluation/blob/main/LEADERBOARD.md) |
-| [カスタマーサポート実験](memory-evidence/) | 16問を使ったローカル実験で、1問あたりの平均入力トークン数がChroma RAG K=12より71.5%少なくなりました。 | [リーダーボード](https://tenconic-ai.github.io/benchmark-results/memory-evidence/#ja) · [元のリポジトリ](https://github.com/tenconic-ai/tenconic-memory-evidence) · [検証手順](https://github.com/tenconic-ai/tenconic-memory-evidence/blob/main/VERIFICATION.md) |
+| [ユーザーメモリ評価](memory-evaluation/) | 5種類のベンチマークで計11,107問を評価しました。全項目がそろう12システム中、2通りの集計でいずれも2位でした。 | [リーダーボード](https://tenconic-ai.github.io/benchmark-results/memory-evaluation/#ja) · [検算用リポジトリ](https://github.com/tenconic-ai/tenconic-memory-evaluation) · [ランキング](https://github.com/tenconic-ai/tenconic-memory-evaluation/blob/main/LEADERBOARD.md) |
+| [カスタマーサポート実験](memory-evidence/) | 16問を使ったローカル実験で、1問あたりの平均入力トークン数がChroma RAG K=12より71.5%少なくなりました。 | [リーダーボード](https://tenconic-ai.github.io/benchmark-results/memory-evidence/#ja) · [検算用リポジトリ](https://github.com/tenconic-ai/tenconic-memory-evidence) · [検証手順](https://github.com/tenconic-ai/tenconic-memory-evidence/blob/main/VERIFICATION.md) |
 
-元のリポジトリで保存済みのスコアと測定値を再計算できます。エンジンの再実行は含まれません。元の記録、評価手順、ライセンスは各リポジトリにあります。
+検算用リポジトリで保存済みのスコアと測定値を再計算できます。エンジンの再実行は含まれません。数値記録と計算手順は各リポジトリにあります。
 
 フォルダ全体をダウンロードし、`index.html`を開いてください。初期表示は英語です。右上で韓国語、簡体字中国語、日本語も選べます。

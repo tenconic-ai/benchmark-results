@@ -8,7 +8,9 @@ Tenconic selected one plan per case after repeated searches with public informat
 
 ## Leaderboard
 
-Compare total weighted costs for Tenconic and the five finalists with valid costs on all 50 Set C cases. Lower is better. This retrospective comparison uses different search conditions. Choose **Set C · points by team** to see all 15 finalists ranked by the sum of their published Set C points, including −1 for ERR and 0 for INF. Select a case to compare individual costs. The [final results workbook](https://roadef.org/challenge/2022/en/results_final_phase.xlsx) supplies the competition data.
+**Official final** shows the [overall standings](https://roadef.org/challenge/2022/en/finalresult.php) with names and affiliations from the [event roster](https://roadef.org/challenge/2022/en/participants.php). **Latest cited records** compares the final minima with the two subsequent publications for each Set C case. The 2025 update is credited to the reporting account because that table does not give a team ID.
+
+Choose **Tenconic comparison** to compare total weighted costs for Tenconic and the five finalists with valid costs on all 50 Set C cases. Lower is better. This retrospective comparison uses different search conditions. Choose **Set C · points by team** to see all 15 finalists ranked by the sum of their published Set C points, including −1 for ERR and 0 for INF. Select a case to compare individual costs. The [final results workbook](https://roadef.org/challenge/2022/en/results_final_phase.xlsx) supplies the competition data.
 
 ## Worked example
 

@@ -24,9 +24,9 @@ Tenconic 已使用官方评分器对未公开的最终解重新评分。读者�
 
 | 研究 | 报告结果 | 核查资料 |
 |---|---|---|
-| [用户记忆评估](memory-evaluation/) | 5 类基准共 11,107 道题。在有完整数据的 12 个系统中，两种加权方式下均排名第 2。 | [排行榜](https://tenconic-ai.github.io/benchmark-results/memory-evaluation/#zh) · [原始仓库](https://github.com/tenconic-ai/tenconic-memory-evaluation) · [排行榜](https://github.com/tenconic-ai/tenconic-memory-evaluation/blob/main/LEADERBOARD.md) |
-| [客户支持实验](memory-evidence/) | 在包含 16 个问题的本地实验中，相比 Chroma RAG K=12，每题平均输入词元数减少了 71.5%。 | [排行榜](https://tenconic-ai.github.io/benchmark-results/memory-evidence/#zh) · [原始仓库](https://github.com/tenconic-ai/tenconic-memory-evidence) · [核查方法](https://github.com/tenconic-ai/tenconic-memory-evidence/blob/main/VERIFICATION.md) |
+| [用户记忆评估](memory-evaluation/) | 5 类基准共 11,107 道题。在有完整数据的 12 个系统中，两种加权方式下均排名第 2。 | [排行榜](https://tenconic-ai.github.io/benchmark-results/memory-evaluation/#zh) · [核算仓库](https://github.com/tenconic-ai/tenconic-memory-evaluation) · [排行榜](https://github.com/tenconic-ai/tenconic-memory-evaluation/blob/main/LEADERBOARD.md) |
+| [客户支持实验](memory-evidence/) | 在包含 16 个问题的本地实验中，相比 Chroma RAG K=12，每题平均输入词元数减少了 71.5%。 | [排行榜](https://tenconic-ai.github.io/benchmark-results/memory-evidence/#zh) · [核算仓库](https://github.com/tenconic-ai/tenconic-memory-evidence) · [核查方法](https://github.com/tenconic-ai/tenconic-memory-evidence/blob/main/VERIFICATION.md) |
 
-可通过原始仓库中的记录重新计算分数和测量值，无法据此重新运行引擎。原始记录、实验方法及许可说明由各仓库维护。
+可通过核算仓库中的记录重新计算分数和测量值，无法据此重新运行引擎。各仓库提供数值记录与计算说明。
 
 下载整个文件夹后打开 `index.html`。界面默认为英语，可在右上角切换为韩语、简体中文或日语。
