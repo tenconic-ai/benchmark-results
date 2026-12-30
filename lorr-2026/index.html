@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="LoRR 2026 Task Scheduling. Compare final task counts on 11 maps with 36 eligible teams and recalculate normalized scores.">
+<title>LoRR 2026 · Task scheduling · Tenconic AI</title>
+<link rel="icon" type="image/png" href="../assets/favicon_TENCONIC_AI_black_1024.png" media="(prefers-color-scheme: light)">
+<link rel="icon" type="image/png" href="../assets/favicon_TENCONIC_AI_white_1024.png" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="../assets/header.css">
+<link rel="stylesheet" href="lorr.css">
+<script src="../assets/language.js"></script>
+</head>
+<body>
+<header class="mast"><div>
+<a class="local" id="wordmark" href="../index.html"><img alt="Tenconic AI" width="176" height="29" src="../assets/logo_TENCONIC_AI_black_transparent_4096.png"><span id="caption">Benchmark results</span></a>
+<div class="language-control">
+<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.6" ry="10"/><path d="M2 12h20"/></svg>
+<select id="language" aria-label="Language" autocomplete="off">
+<option value="en" lang="en">English</option><option value="ko" lang="ko">한국어</option><option value="zh" lang="zh-Hans">简体中文</option><option value="ja" lang="ja">日本語</option>
+</select></div></div></header>
+<main>
+  <div class="topline"><a href="../index.html" class="local" id="home"></a></div>
+  <h1 id="title"></h1>
+  <p id="lead" class="lead"></p>
+  <section class="metrics" id="metrics"></section>
+  <div class="scope"><p id="context"></p><a id="jump" href="#calculation"></a></div>
+  <section id="leaderboard" aria-labelledby="board-title">
+    <div class="row head">
+      <h2 id="board-title"></h2>
+      <div class="filters">
+        <select id="map"></select>
+        <input id="search" type="search" maxlength="90" autocomplete="off">
+      </div>
+    </div>
+    <div class="tabs" role="group" id="views">
+      <button type="button" data-mode="comparison"></button>
+      <button type="button" data-mode="official"></button>
+      <button type="button" data-mode="maps"></button>
+    </div>
+    <p class="intro" id="intro"></p>
+    <div class="bar" aria-live="polite"><strong id="highlight"></strong><span id="basis"></span></div>
+    <div role="region" aria-labelledby="board-title" class="scroll" tabindex="0" id="board-scroll">
+      <table id="board"></table>
+    </div>
+    <div class="row foot">
+      <div><span id="count" aria-live="polite"></span><button type="button" id="expand"></button></div>
+      <a href="https://www.leagueofrobotrunners.org/api/leader_board?track=Scheduler&amp;comp_id=69ddc7598fc62aa3a2f634ad" id="ranking" target="_blank" rel="noreferrer"></a>
+    </div>
+  </section>
+  <section id="calculation" aria-labelledby="calc-title">
+    <div class="row head"><h2 id="calc-title"></h2><select id="system"></select></div>
+    <p id="formula" class="intro"></p>
+    <div class="scroll" role="region" aria-labelledby="calc-title" tabindex="0">
+      <table id="arithmetic"></table>
+    </div>
+    <div class="bar sum" aria-live="polite"><strong id="sum-title"></strong><span id="sum-value"></span></div>
+    <div class="proof">
+      <p id="comparison-note"></p>
+      <h3 id="verify-title"></h3>
+      <p id="downloads-note"></p>
+      <div class="downloads">
+        <a href="lorr.csv" download>lorr.csv ↓</a><a href="official.csv" download>official.csv ↓</a>
+        <a href="verify_lorr.py" download>verify_lorr.py ↓</a>
+      </div>
+      <code>python verify_lorr.py</code>
+      <p id="online"></p><code>python verify_lorr.py --online</code>
+      <p id="limits"></p>
+    </div>
+  </section>
+  <footer>
+    <h3 id="source-title"></h3>
+    <p id="eligibility"></p>
+    <nav>
+      <a id="archive" href="https://github.com/MAPF-Competition/Code-Archive/blob/72220d9e72d30c43f8d1047e9d84d7e4379099f7/2026%20Competition/README.md" target="_blank" rel="noreferrer"></a>
+      <a id="review" href="https://github.com/MAPF-Competition/web_resource/blob/main/articles/2026-09-01-results-review.md" target="_blank" rel="noreferrer"></a>
+      <a id="settings" href="https://github.com/MAPF-Competition/Benchmark-Archive/blob/1adae003763d53eb4100a59ce4bcbc0c7212eae0/2026%20Competition/Main%20Round%20Evaluation%20Instances/cli.json" target="_blank" rel="noreferrer"></a>
+    </nav>
+  </footer>
+</main>
+<script src="scores.js"></script>
+<script src="labels.js"></script>
+<script src="lorr.js"></script>
+</body>
+</html>

@@ -7,9 +7,9 @@
 
 # Tenconic AI ベンチマーク結果
 
-**[結果をブラウザで見る](https://tenconic-ai.github.io/benchmark-results/#ja)**
+**[公開済みの結果をブラウザで見る](https://tenconic-ai.github.io/benchmark-results/#ja)**
 
-最適化の研究2件と、すでに公開したメモリの研究2件をまとめました。研究ごとに指標が異なるため、共通の順位は設けていません。
+最適化の研究3件と、すでに公開したメモリの研究2件をまとめました。研究ごとに指標が異なるため、共通の順位は設けていません。
 
 ## 最適化
 
@@ -17,8 +17,9 @@
 |---|---|---|
 | [ルノー 2022 · トラック積載](renault-2022/) | Cの全50問で、2025年7月15日までの参照表にある最低加重コストを下回りました。 | [リーダーボード](https://tenconic-ai.github.io/benchmark-results/renault-2022/#ja) · [結果表](renault-2022/renault.csv) · [比較プログラム](renault-2022/verify_renault.py) |
 | [Orange 2026 · ネットワーク経路](orange-2026/) | 採点ツール1.3.0による予選の再集計値と比べ、Xの全12問で負荷ベクトルが改善しました。最大負荷はすべて同じでした。 | [リーダーボード](https://tenconic-ai.github.io/benchmark-results/orange-2026/#ja) · [結果表](orange-2026/orange.csv) · [比較プログラム](orange-2026/verify_orange.py) |
+| [LoRR 2026 · タスクスケジューリング](lorr-2026/) | 全11マップで有効な公式最高記録を上回りました。大会後に異なる機材で実行し、マップ別に選んだ結果は6.223点、公式1位の単一提出は5.082点です。Tenconicの得点は事後比較用です。 | [リーダーボード](https://tenconic-ai.github.io/benchmark-results/lorr-2026/#ja) · [完了タスク数](lorr-2026/lorr.csv) · [公式記録](lorr-2026/official.csv) · [比較プログラム](lorr-2026/verify_lorr.py) |
 
-最終解は非公開です。Tenconicが公式ツールで再採点しました。公開資料から参照値と計算を確認できます。第三者による独立した再採点は未実施です。大会の順位や制限時間内の性能は評価の対象外です。
+最終解は非公開です。ルノーと Orange の最終解は Tenconic が公式ツールで再採点しました。LoRR は大会後のローカルシミュレーションによる比較です。公開資料から参照値と計算を確認できます。第三者による独立した再採点は未実施です。大会の順位や制限時間内の性能は評価の対象外です。
 
 ## AIメモリ
 

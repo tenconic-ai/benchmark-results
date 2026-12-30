@@ -7,9 +7,9 @@
 
 # Tenconic AI benchmark results
 
-**[Explore the interactive results](https://tenconic-ai.github.io/benchmark-results/#en)**
+**[Explore the published interactive results](https://tenconic-ai.github.io/benchmark-results/#en)**
 
-This index connects two optimization studies with two previously published memory studies. Each entry explains what a reader can check. Results across these studies use different measures and have no joint ranking.
+This index connects three optimization studies with two previously published memory studies. Each entry explains what a reader can check. Results across these studies use different measures and have no joint ranking.
 
 ## Optimization
 
@@ -17,8 +17,9 @@ This index connects two optimization studies with two previously published memor
 |---|---|---|
 | [Renault 2022 · Truck loading](renault-2022/) | 50 of 50 Set C costs below the best cited values through 15 July 2025 | [Leaderboard](https://tenconic-ai.github.io/benchmark-results/renault-2022/#en) · [Per-case costs](renault-2022/renault.csv) · [Reference comparison](renault-2022/verify_renault.py) |
 | [Orange 2026 · Network routing](orange-2026/) | 12 of 12 Set X load vectors improved against the 1.3.0 qualification table, with all peaks tied | [Leaderboard](https://tenconic-ai.github.io/benchmark-results/orange-2026/#en) · [First differences](orange-2026/orange.csv) · [Reference comparison](orange-2026/verify_orange.py) |
+| [LoRR 2026 · Task scheduling](lorr-2026/) | Tenconic exceeded the best eligible result on each of 11 maps. Map-by-map local selections scored 6.223, versus 5.082 for the official winner’s single submission. The comparison uses different hardware and gives Tenconic no official rank. | [Leaderboard](https://tenconic-ai.github.io/benchmark-results/lorr-2026/#en) · [Completed tasks](lorr-2026/lorr.csv) · [Official scores](lorr-2026/official.csv) · [Comparison script](lorr-2026/verify_lorr.py) |
 
-Tenconic reran official checkers on selected private plans. Public checks cover the reference values and arithmetic. No external reviewer has independently rescored the private plans. These retrospective results carry no competition rank or runtime claim.
+For Renault and Orange, Tenconic reran official checkers on selected private plans. LoRR uses a retrospective local simulation. Public checks cover the reference values and arithmetic. No external reviewer has independently rescored the private plans. These retrospective results carry no competition rank or runtime claim.
 
 ## Memory
 
@@ -31,4 +32,4 @@ Use the six panel totals to recalculate the weighted memory scores and the five 
 
 ## Browse
 
-Download the directory and open `index.html` to browse in English, Korean, Simplified Chinese or Japanese. English is the default. The four folders can be linked separately. Each memory study links to a downloadable aggregate verification package.
+Download the directory and open `index.html` to browse in English, Korean, Simplified Chinese or Japanese. English is the default. The five study folders can be linked separately. Each memory study links to a downloadable aggregate verification package.

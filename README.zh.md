@@ -7,9 +7,9 @@
 
 # Tenconic AI 基准测试结果
 
-**[查看交互式结果](https://tenconic-ai.github.io/benchmark-results/#zh)**
+**[查看已发布的交互式结果](https://tenconic-ai.github.io/benchmark-results/#zh)**
 
-本页汇总两项优化研究和两项已公开的记忆研究。各研究采用不同指标，不设统一排名。
+本页汇总三项优化研究和两项已公开的记忆研究。各研究采用不同指标，不设统一排名。
 
 ## 优化
 
@@ -17,8 +17,9 @@
 |---|---|---|
 | [雷诺 2022 · 卡车装载](renault-2022/) | C 组 50 个算例的加权成本均低于截至 2025 年 7 月 15 日所引公开表中的最低值。 | [排行榜](https://tenconic-ai.github.io/benchmark-results/renault-2022/#zh) · [结果表](renault-2022/renault.csv) · [比较程序](renault-2022/verify_renault.py) |
 | [Orange 2026 · 网络路由](orange-2026/) | 与评分器 1.3.0 重新计算的预选赛结果相比，X 组 12 个算例的负载向量均有改善。峰值负载均持平。 | [排行榜](https://tenconic-ai.github.io/benchmark-results/orange-2026/#zh) · [结果表](orange-2026/orange.csv) · [比较程序](orange-2026/verify_orange.py) |
+| [LoRR 2026 · 任务调度](lorr-2026/) | 全部 11 张地图的完成量均超过有效参赛最高纪录。赛后在不同硬件上按地图选取的结果合计 6.223 分，官方冠军的单次提交为 5.082 分。Tenconic 的结果仅用于赛后对比。 | [排行榜](https://tenconic-ai.github.io/benchmark-results/lorr-2026/#zh) · [完成任务数](lorr-2026/lorr.csv) · [官方成绩](lorr-2026/official.csv) · [比较程序](lorr-2026/verify_lorr.py) |
 
-Tenconic 已使用官方评分器对未公开的最终解重新评分。读者可核对参考值和计算过程。第三方尚未独立重新评分。本研究不涉及比赛排名或规定时限内的表现。
+雷诺和 Orange 的未公开最终解由 Tenconic 使用官方评分器重新评分。LoRR 为赛后本地模拟比较。读者可核对参考值和计算过程。第三方尚未独立重新评分。本研究不涉及比赛排名或规定时限内的表现。
 
 ## AI 记忆
 
