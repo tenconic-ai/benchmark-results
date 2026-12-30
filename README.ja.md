@@ -1,0 +1,32 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logo_TENCONIC_AI_white_transparent_4096.png">
+  <img alt="Tenconic AI" src="assets/logo_TENCONIC_AI_black_transparent_4096.png" width="230">
+</picture>
+
+[English](README.md) · [한국어](README.ko.md) · [简体中文](README.zh.md) · **日本語**
+
+# Tenconic AI ベンチマーク結果
+
+**[結果をブラウザで見る](https://tenconic-ai.github.io/benchmark-results/#ja)**
+
+最適化の研究2件と、すでに公開したメモリの研究2件をまとめました。研究ごとに指標が異なるため、共通の順位は設けていません。
+
+## 最適化
+
+| 研究 | 報告された結果 | 確認用の資料 |
+|---|---|---|
+| [ルノー 2022 · トラック積載](renault-2022/) | Cの全50問で、2025年7月15日までの参照表にある最低加重コストを下回りました。 | [結果表](renault-2022/renault.csv) · [比較プログラム](renault-2022/verify_renault.py) |
+| [Orange 2026 · ネットワーク経路](orange-2026/) | 採点ツール1.3.0による予選の再集計値と比べ、Xの全12問で負荷ベクトルが改善しました。最大負荷はすべて同じでした。 | [結果表](orange-2026/orange.csv) · [比較プログラム](orange-2026/verify_orange.py) |
+
+最終解は非公開です。Tenconicが公式ツールで再採点しました。公開資料から参照値と計算を確認できます。第三者による独立した再採点は未実施です。大会の順位や制限時間内の性能は評価の対象外です。
+
+## AIメモリ
+
+| 研究 | 報告された結果 | 確認用の資料 |
+|---|---|---|
+| [ユーザーメモリ評価](memory-evaluation/) | 5種類のベンチマークで計11,107問を評価しました。全項目がそろう12システム中、2通りの集計でいずれも2位でした。 | [元のリポジトリ](https://github.com/tenconic-ai/tenconic-memory-evaluation) · [ランキング](https://github.com/tenconic-ai/tenconic-memory-evaluation/blob/main/LEADERBOARD.md) |
+| [カスタマーサポート実験](memory-evidence/) | 16問を使ったローカル実験で、1問あたりの平均入力トークン数がChroma RAG K=12より71.5%少なくなりました。 | [元のリポジトリ](https://github.com/tenconic-ai/tenconic-memory-evidence) · [検証手順](https://github.com/tenconic-ai/tenconic-memory-evidence/blob/main/VERIFICATION.md) |
+
+元のリポジトリで保存済みのスコアと測定値を再計算できます。エンジンの再実行は含まれません。元の記録、評価手順、ライセンスは各リポジトリにあります。
+
+フォルダ全体をダウンロードし、`index.html`を開いてください。初期表示は英語です。右上で韓国語、簡体字中国語、日本語も選べます。
