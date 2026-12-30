@@ -94,3 +94,11 @@
 .offline{margin:22px 0 14px;background:#fff;border:1px solid #cddce1;border-radius:10px;padding:18px 20px}
 .offline a{font-weight:650}.offline p{font-size:14px;margin:7px 0 12px;color:#45606e;max-width:93ch}
 .offline code{background:#eff4f6;padding:8px 12px;display:inline-block;font-size:14px;overflow-wrap:anywhere}
+
+.board .checker-difference{margin:0;padding:0 22px 14px;border:0;background:white}
+.board .checker-difference summary{color:var(--accent);font-size:14px;line-height:1.5}
+.board .checker-difference p{color:#395d69;line-height:1.6;margin:6px 0 0;font-size:14px}
+@media(max-width:760px){
+ .board .checker-difference{padding:0 14px 12px}
+ .board .checker-difference :is(summary,p){font-size:13px}
+}

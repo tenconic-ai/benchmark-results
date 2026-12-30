@@ -13,7 +13,21 @@
     official:['Official final','공식 결선','正式决赛','公式決勝'],
     officialQual:['Qualification','공식 예선','正式预选赛','公式予選'],
     latest:['Latest cited records','최근 공개 기록','最新引用记录','直近の公開記録'],
-    revised:['Recalculated records','재채점 공개 기록','重算后的公开记录','再採点の公開記録'],
+    revised:['Latest comparison · 1.3.0','최신 재채점 비교 · 1.3.0','最新重算对比 · 1.3.0','最新の再採点比較 · 1.3.0'],
+    publishedChanges:['Original and recalculated best teams','예선·재채점 최고 팀 변화','预选赛与重算最佳队伍','予選と再採点の最上位チーム'],
+    projection:['Simulated standings · 74 teams','가상 종합 순위 · 74개 팀','模拟总排名 · 74 支队伍','仮想総合順位 · 74チーム'],
+    projectedRank:['Simulated rank','가상 순위','模拟排名','仮想順位'],
+    projectedPts:['Simulated points','가상 점수','模拟积分','仮想得点'],
+    actualRank:['Official rank','공식 순위','官方排名','公式順位'],
+    actualPts:['Official points','공식 점수','官方积分','公式得点'],
+    localRun:['Local rescoring · 1.2.2 and 1.2.3','자체 재채점 · 1.2.2 및 1.2.3','本地重算 · 1.2.2 和 1.2.3','ローカル再採点 · 1.2.2 と 1.2.3'],
+    projectionIntro:['We added Tenconic’s post-event results to the 73 teams in the original qualification table and recalculated everyone’s points. Both checker versions give eight first places. The simulation has no official standing.','예선에 참가한 73개 팀의 순위표에 텐코닉의 사후 연구 결과를 추가해 모든 팀의 점수를 다시 계산했습니다. 두 구버전 모두 8개 과제에서 1위입니다. 텐코닉의 가상 순위는 공식 대회 성적과 구분됩니다.','在原预选赛 73 支队伍的排名中加入 Tenconic 的赛后研究结果，重新计算所有队伍的积分。两个旧版评分器均有 8 个算例排名第一。Tenconic 的模拟排名不属于正式比赛成绩。','予選73チームの順位表にTenconicの事後研究の結果を加え、全チームの得点を再計算しました。旧版のどちらでも8問で1位です。Tenconicの仮想順位は大会の公式成績とは異なります。'],
+    limits:['The original checker build is unconfirmed. The public log leaves two comparisons unresolved, setX-03 against J156 and setX-04 against S24. We include wins, ties and losses in both cases. All nine combinations give the same overall ranks.','예선에 사용한 정확한 채점기 빌드는 확인되지 않았습니다. 공개 로그로는 setX-03의 J156, setX-04의 S24와 우열을 확정할 수 없어 각각 승·무·패를 모두 계산했습니다. 9가지 조합에서 종합 순위는 같습니다.','原预选赛的具体评分器版本尚未确认。公开日志无法判定 setX-03 对 J156 和 setX-04 对 S24 的结果。两项均考虑胜、平、负，9 种组合的总排名一致。','予選時の正確なビルドは未確認です。公開ログではsetX-03のJ156、setX-04のS24との優劣が確定できません。それぞれ勝ち・引き分け・負けを考慮した全9通りで総合順位は同じです。'],
+    why:['Why eight first places but 12 improvements?','왜 예선 기준 8개 1위이고 재채점은 12개 모두 우세한가요?','为何预选赛模拟中 8 项第一，重算却有 12 项更优？','予選基準で8問が1位、再採点で12問すべて改善となる理由'],
+    precision:['The plans are the same. Checker 1.3.0 uses fractions to avoid earlier floating-point errors. On setX-09 the old checkers put Tenconic 0.000001 behind the best team at position 52. With 1.3.0 that value ties and Tenconic leads at position 55. Only one best result per case was published for 1.3.0.','답안은 같습니다. 1.3.0은 부동소수점 오차를 줄이기 위해 분수로 계산합니다. 예를 들어 setX-09는 구버전에서 52번째 부하값이 최고 팀보다 0.000001 높아 2위였습니다. 1.3.0에서는 그 값이 같고 55번째에서 텐코닉이 앞섭니다. 주최 측이 공개한 1.3.0 결과는 과제별 최고 기록 한 건씩입니다.','方案相同。1.3.0 使用分数计算以避免浮点误差。以 setX-09 为例，旧版中 Tenconic 在第 52 位高出 0.000001，位列第二。1.3.0 下该处相同，Tenconic 在第 55 位领先。1.3.0 每个算例只公布了一个最佳结果。','解は同じです。1.3.0では浮動小数点の誤差を避けるために分数で計算します。setX-09は旧版で52番目の負荷が最上位より0.000001高く2位でした。1.3.0では同値になり、55番目でTenconicが上回ります。1.3.0の公表結果は各問の最上位のみです。'],
+    calc:['Recalculate points','가상 점수 검산','复算积分','得点の再計算'],
+    log:['Official comparison log','공식 비교 로그','官方对比日志','公式比較ログ'],
+    release:['Checker change','채점기 변경 공지','评分器更新说明','採点ツールの変更点'],
     vs:['Tenconic comparison','텐코닉 비교','Tenconic 对比','Tenconicとの比較'],
     category:['Record type','기록 유형','记录类别','記録の種類'],
     rosters:['Team directory','참가팀 명단','参赛队伍','参加チーム一覧'],
@@ -159,13 +173,16 @@
   const updates='https://github.com/renault-iaa/challenge-roadef-2022/issues/52#issuecomment-';
   const tabs=el('div',undefined,'record-tabs'),tabButtons=[];
   const views=ren ? [['vs','teams'],['official','official'],['latest','latest']]
-    : orange ? [['vs','cases'],['officialQual','teams'],['revised','latest']]
+    : orange ? [['vs','projected'],['officialQual','teams'],['revised','cases']]
     : kind==='evaluation' ? [['vs','summary'],['combined','questions'],['panel','locomo']]
     : [['vs','summary'],['metrics','quality']];
   let mode=views[0][1], expanded=false;
   function activeView(){
     if(ren)return mode==='latest'?'latest':mode==='official'||mode==='points'?'official':'vs';
-    if(orange)return mode==='latest'?'revised':mode==='teams'||mode.startsWith('q-')?'officialQual':'vs';
+    if(orange){
+      if(mode==='projected'||mode.startsWith('p-'))return 'vs';
+      return mode==='teams'||mode.startsWith('q-')?'officialQual':'revised';
+    }
     if(mode==='summary')return 'vs';
     if(kind==='support')return 'metrics';
     return Object.hasOwn(panels,mode)?'panel':'combined';
@@ -193,18 +210,28 @@
   head.append(heading,options);wrap.append(table);wrap.tabIndex=0;
   const control=el('div');control.append(count,toggle);footer.append(control,links);
   toggle.type='button';count.setAttribute('aria-live','polite');
-  node.append(head,tabs,comparison,explain,caption,wrap,footer,note);
+  const why=el('details',undefined,'checker-difference'),whyTitle=el('summary'),reason=el('p');
+  why.append(whyTitle,reason);
+  node.append(head,tabs,comparison,explain);
+  if(orange)node.append(why);
+  node.append(caption,wrap,footer,note);
   const line=(summary,desc)=>caption.replaceChildren(el('b',summary),el('span',desc));
   function makeOptions(){
     const option=(parent,value,label)=>{const opt=el('option',label);opt.value=value;parent.append(opt);};
     select.replaceChildren();
-    select.hidden=mode==='latest'||mode==='summary';
+    select.hidden=(ren && mode==='latest')||mode==='summary';
     if(select.hidden)return;
     const view=activeView();
-    if(view==='vs'){
-      option(select,ren?'teams':'cases',t(ren?'renFull':'allCases'));
+    if(view==='vs' || view==='revised'){
+      if(ren)option(select,'teams',t('renFull'));
+      else if(view==='vs')option(select,'projected',t('projection'));
+      else{
+        option(select,'cases',t('allCases')+' · 1.3.0');
+        option(select,'latest',t('publishedChanges'));
+      }
       const group=el('optgroup');group.label=t('casePick');
-      (ren?R:O).forEach(r=>option(group,r.case,t('casePick')+' · '+r.case));select.append(group);
+      const prefix=orange && view==='vs'?'p-':'';
+      (ren?R:O).forEach(r=>option(group,prefix+r.case,t('casePick')+' · '+r.case));select.append(group);
     }else if(view==='official'){
       option(select,'official',t('allFinal'));
       option(select,'points',t('renPoints'));
@@ -239,6 +266,11 @@
     table.classList.toggle('case-overview',overview);
     comparison.hidden=true;comparison.replaceChildren();
     const revisedSource=source.orange.replace('readme.md','loads_vector.csv.checker1.3.0');
+    if(orange){
+      why.hidden=view==='officialQual';
+      whyTitle.textContent=t('why');
+      reason.replaceChildren(document.createTextNode(t('precision')+' '),namedLink(t('release')+' ↗',source.orange.split('/-/')[0]+'/-/issues/24'));
+    }
     if(history && ren){
       columns=['cId','finTeam','finCost','credit','newCost','dates'];emphasis=4;
       rows=R.map((r,i)=>{
@@ -303,6 +335,13 @@
       const ref=whole?R.reduce((s,r)=>s+Number(r.reference),0):Number(R[i].reference);
       line(own+' · '+price(value),t(whole?'refSum':'ref')+' · '+price(ref));
       intro=t(whole?'renCompare':'caseCost');detail=t('independent');
+    }else if(view==='vs'){
+      const id=mode==='projected'?null:mode.slice(2);
+      columns=['projectedRank','team','projectedPts','actualRank','actualPts'];
+      rows=id?data.projection.cases[id]:data.projection.overall;
+      const us=rows.find(r=>r[1]===own);
+      intro=t('projectionIntro');detail=t('limits');
+      line((id?id+' · ':'')+own+' · '+t('projectedRank')+' '+us[0]+' / '+rows.length+' · '+t('points')+' '+us[2],t('localRun'));
     }else if(mode==='teams'){
       columns=['rank','team','points','best','scored'];
       rows=data.teams.map(([id,rank,pts,best,valid])=>[rank,id,pts,best,valid+'/12']);
@@ -314,13 +353,13 @@
       intro=t('comparisonNote');src=revisedSource;
       line(own+' · '+wins+' / '+O.length+' '+t('cases'),t('oAfter'));
     }else{
-      const id=view==='vs'?mode:mode.slice(2),idx=O.findIndex(v=>v.case===id);
+      const id=view==='revised'?mode:mode.slice(2),idx=O.findIndex(v=>v.case===id);
       columns=['rank','team','points','overall'];
       rows=data.teams.filter(r=>Number.isInteger(r[5][idx])).map(r=>{
         const rank=r[5][idx];
         return [rank,r[0],Math.max(16-rank,0),r[1]];
       }).sort((a,b)=>a[0]-b[0]);
-      if(view==='vs'){
+      if(view==='revised'){
         const r=O[idx],back=el('button','← '+t('allCases'));
         back.type='button';back.addEventListener('click',()=>{change('cases');select.focus();});
         const top=el('div',undefined,'comparison-top');
@@ -381,7 +420,10 @@
       if(ren){
         links.append(namedLink(t('rosters')+' ↗',directory));
         if(history)links.append(namedLink(t('june')+' ↗',updates+'2152275336'),namedLink(t('july')+' ↗',updates+'3073063348'));
-      }else if(view==='vs' && !overview){
+      }else if(view==='vs'){
+        links.append(namedLink(t('log')+' ↗',source.orange.replace('readme.md','log')),
+          namedLink(t('calc')+' ↗',base+'benchmark-results/blob/main/orange-2026/verify_qualification.py'));
+      }else if(view==='revised' && !history && !overview){
         links.append(namedLink(t('revised')+' ↗',revisedSource));
       }else if(history || overview){
         links.append(namedLink(t('rosters')+' ↗',source.orange));
