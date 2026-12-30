@@ -4,7 +4,7 @@
 
 The 5 October 2026 study used 24 synthetic customer-support records, 16 questions and three repetitions across five configurations, totaling 240 answer calls. Tenconic used 309.25 input tokens per question versus 1,083.81 for Chroma RAG K=12, a 71.5% decrease. Average completion time fell from 897.15 to 543.25 ms.
 
-These measurements apply to this workload, hardware and model. Internal reviewers assessed answer and source correctness. The verification repository provides anonymized measurements and an offline script.
+These measurements apply to this workload, hardware and model. Internal reviewers assessed answer and source correctness. The [aggregate release](https://github.com/tenconic-ai/tenconic-memory-evidence/releases/download/v2-20261230/tenconic-memory-evidence-aggregate-v2-20261230.zip) provides answer-free totals and an offline recalculation script. The aggregates cannot independently verify the answers, sources, or engine execution.
 
 ## Leaderboard
 
@@ -12,4 +12,4 @@ Compare all five configurations by answer and source correctness, input tokens, 
 
 ## Check the numbers offline
 
-[Download the verification ZIP](https://github.com/tenconic-ai/tenconic-memory-evidence/archive/refs/heads/main.zip). Extract it once and run `python -B verify.py --self-test` from the directory containing `verify.py`. The script recalculates numerical results from the saved records. It cannot independently reassess the withheld answers.
+[Download the aggregate release ZIP](https://github.com/tenconic-ai/tenconic-memory-evidence/releases/download/v2-20261230/tenconic-memory-evidence-aggregate-v2-20261230.zip). Extract it and follow its README to recalculate the supplied totals offline. On the page, expand **View totals and calculations**. For each configuration, the leaderboard uses `input token total / 48 calls`, `sum of per-question first-content medians / 16 questions`, `sum of per-question completion medians / 16 questions`, and the supplied count of questions passing both answer and source review. The comparison with Chroma K=12 uses the same formulas. Latencies are means of 16 per-question medians. Calls are grouped by question before taking medians.
