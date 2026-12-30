@@ -76,11 +76,24 @@
     qualification:['Qualification · 73 teams','예선 · 73개 팀','预选赛 · 73 支队伍','予選 · 73チーム'],
     original:['Official qualification points from October 2026. Recalculated records show the November update. The organizers have yet to publish final results.','2026년 10월에 발표한 공식 예선 점수입니다. 11월 갱신분은 재채점 공개 기록에서 볼 수 있습니다. 결선 결과는 아직 발표되지 않았습니다.','2026 年 10 月的官方预选赛积分。11 月的更新见重算后的公开记录。决赛结果尚未公布。','2026年10月発表の公式予選得点です。11月の更新は再採点の公開記録に掲載しています。決勝結果はまだ発表されていません。'],
     outside:['Tenconic’s post-event study is excluded from these standings.','텐코닉의 사후 연구 결과는 이 순위에서 제외했습니다.','本排名不包含 Tenconic 的赛后研究。','Tenconicの事後研究はこの順位に含まれません。'],
-    pair:['Two-plan comparison using checker 1.3.0. All earlier loads tie. The smaller value at the first difference wins. This does not assign a 73-team rank.','채점기 1.3.0 기준으로 두 안을 비교했습니다. 앞선 부하값은 모두 같고 첫 차이에서 낮은 쪽이 우세합니다. 73개 팀 전체의 순위는 산정하지 않습니다.','按评分器 1.3.0 比较两种方案。此前的负载值相等，首个差异处较低者胜出。此比较不赋予 73 队总排名。','採点ツール1.3.0で2案を比較します。それ以前は同値で、最初に異なる位置で小さい方が上位です。73チーム中の順位は算出しません。'],
-    load:['Load at first difference','첫 차이 부하값','首个差异处的负载','最初の相違点の負荷'],
-    position:['First difference','첫 차이 순번','首个差异位置','最初に異なる位置'],
-    pub:['Qualification best · 1.3.0','예선 최고 · 1.3.0','预选赛最佳 · 1.3.0','予選最高 · 1.3.0'],
-    follow:['Later comparison','사후 비교','赛后比较','大会後の比較'],
+    allCases:['All 12 cases','전체 12개 과제','全部 12 个算例','全12問'],
+    position:['First difference','첫 차이 순번','首个差异位置','最初の差の位置'],
+    pub:['Best published load','공개 최고 기록','公开最佳值','公開最良値'],
+    bestTeam:['Best team · 1.3.0','재채점 최고 팀','重算最佳队伍','再採点の最上位チーム'],
+    delta:['Difference','차이','差值','差'],
+    tenconic:['Tenconic','텐코닉','Tenconic','Tenconic'],
+    caseSearch:['Case, team, ID or country','과제·팀명·번호·국가 검색','搜索算例、队伍、编号或国家','問題・チーム・ID・国で検索'],
+    comparisonNote:['The published checker 1.3.0 results list one best team per case. The lower load at the first difference wins. Select a case to see the original qualification standings below the comparison.','채점기 1.3.0 재채점표에는 과제별 최고 팀 한 곳만 공개됐습니다. 부하가 처음 달라지는 지점에서 값이 낮은 쪽이 우세합니다. 과제를 누르면 비교값 아래에 당시 공식 예선 순위가 표시됩니다.','评分器 1.3.0 的重算表仅公布每个算例的最佳队伍。在首个不同位置，负载较低者胜出。选择算例即可在对比下方查看原预选赛排名。','採点ツール1.3.0の再採点表には各問の最上位チームのみが掲載されています。最初に異なる位置の負荷が小さい方が上位です。問題を選ぶと比較の下に当時の公式予選順位が表示されます。'],
+    rankScope:['These are the original qualification ranks for valid entries. The 1.3.0 update lists only the best team for each case. Tenconic has no official rank.','아래는 예선 당시 유효한 결과를 낸 팀의 공식 순위입니다. 1.3.0 재채점표는 과제별 최고 팀만 공개했으며 텐코닉은 공식 예선 순위에 포함되지 않습니다.','下表为原预选赛有效成绩的官方排名。1.3.0 重算表只列出各算例最佳队伍。Tenconic 没有官方名次。','以下は予選当時の有効な成績の公式順位です。1.3.0の再採点表には各問の最上位のみが掲載され、Tenconicに公式順位はありません。'],
+    lowerLoad:['Lower load at the first difference wins.','첫 차이에서 부하가 낮은 쪽이 우세합니다.','首个差异处负载较低者胜出。','最初に異なる位置で負荷が小さい方が上位です。'],
+    validTeams:['Teams with valid results','유효 기록 보유 팀','有有效成绩的队伍','有効な成績のあるチーム'],
+    combined:['Overall rankings','종합 순위','综合排名','総合順位'],
+    metrics:['Rank by metric','지표별 순위','各指标排名','指標別順位'],
+    qRank:['Question-weighted rank','문항 가중 순위','题数加权排名','問題数加重順位'],
+    qScore:['Question-weighted score','문항 가중 점수','题数加权得分','問題数加重スコア'],
+    eRank:['Equal-weight rank','동일 가중 순위','等权排名','均等加重順位'],
+    eScore:['Equal-weight score','동일 가중 점수','等权得分','均等加重スコア'],
+    tokenSaving:['Fewer input tokens','입력 토큰 절감률','输入词元减少比例','入力トークン削減率'],
     cases:['cases improved','과제 개선','算例改善','問で改善'],
     casePick:['Compare one case','과제별 비교','按算例比较','問題別の比較'],
     compare:['Case tables ↓','과제별 표 ↓','算例表 ↓','問題別の表 ↓'],
@@ -145,71 +158,72 @@
   const finalResults='https://roadef.org/challenge/2022/en/finalresult.php';
   const updates='https://github.com/renault-iaa/challenge-roadef-2022/issues/52#issuecomment-';
   const tabs=el('div',undefined,'record-tabs'),tabButtons=[];
-  const categories=ren?['official','latest','vs']:['officialQual','revised','vs'];
-  function viewIndex(){
-    if(mode==='latest')return 1;
-    if(ren)return mode==='official'||mode==='points'?0:2;
-    return mode==='teams'||mode.startsWith('q-')?0:2;
+  const views=ren ? [['vs','teams'],['official','official'],['latest','latest']]
+    : orange ? [['vs','cases'],['officialQual','teams'],['revised','latest']]
+    : kind==='evaluation' ? [['vs','summary'],['combined','questions'],['panel','locomo']]
+    : [['vs','summary'],['metrics','quality']];
+  let mode=views[0][1], expanded=false;
+  function activeView(){
+    if(ren)return mode==='latest'?'latest':mode==='official'||mode==='points'?'official':'vs';
+    if(orange)return mode==='latest'?'revised':mode==='teams'||mode.startsWith('q-')?'officialQual':'vs';
+    if(mode==='summary')return 'vs';
+    if(kind==='support')return 'metrics';
+    return Object.hasOwn(panels,mode)?'panel':'combined';
   }
   function change(next){
     mode=next;search.value='';expanded=false;wrap.scrollLeft=0;
     makeOptions();render();
   }
-  if(opt){
-    tabs.setAttribute('role','group');
-    categories.forEach((k,i)=>{
-      const button=el('button');button.type='button';
-      button.addEventListener('click',()=>change((ren?['official','latest','teams']:['teams','latest',O[0].case])[i]));
-      tabButtons.push(button);tabs.append(button);
-    });
+  tabs.setAttribute('role','group');
+  if(views.length===2)tabs.classList.add('dual');
+  for(const [key,first] of views){
+    const button=el('button');button.type='button';
+    button.addEventListener('click',()=>change(first));
+    tabButtons.push([key,button]);tabs.append(button);
   }
   const select=el('select'),search=el('input'),head=el('div',undefined,'board-head');
   const heading=el('h2'),options=el('div',undefined,'options'),explain=el('p',undefined,'explanation');
   const caption=el('div',undefined,'caption'),wrap=el('div',undefined,'board-scroll'),table=el('table');
   const footer=el('div',undefined,'footrow'),note=el('p',undefined,'board-note');
   const count=el('span'),toggle=el('button'),links=el('div');
-  let mode=opt?(ren?'official':'teams'):kind==='support'?'quality':'questions', expanded=false;
+  const comparison=el('div',undefined,'case-comparison');
   node.classList.add('board',opt?'optimization-board':'memory');
   search.type='search';search.maxLength=125;
   options.append(select); if(opt)options.append(search);
   head.append(heading,options);wrap.append(table);wrap.tabIndex=0;
   const control=el('div');control.append(count,toggle);footer.append(control,links);
   toggle.type='button';count.setAttribute('aria-live','polite');
-  node.append(head);
-  if(opt)node.append(tabs);
-  node.append(explain,caption,wrap,footer,note);
+  node.append(head,tabs,comparison,explain,caption,wrap,footer,note);
   const line=(summary,desc)=>caption.replaceChildren(el('b',summary),el('span',desc));
   function makeOptions(){
     const option=(parent,value,label)=>{const opt=el('option',label);opt.value=value;parent.append(opt);};
     select.replaceChildren();
-    if(opt){
-      const view=viewIndex();
-      select.hidden=view===1;
-      if(view===0){
-        if(ren){
-          option(select,'official',t('allFinal'));
-          option(select,'points',t('renPoints'));
-        }else{
-          option(select,'teams',t('qualification'));
-          const qual=el('optgroup');qual.label=t('qualCases');
-          O.forEach(r=>option(qual,'q-'+r.case,t('qualCases')+' · '+r.case));
-          select.append(qual);
-        }
-      }else if(view===2){
-        if(ren)option(select,'teams',t('renFull'));
-        const group=el('optgroup');group.label=t('casePick');
-        (ren?R:O).forEach(r=>option(group,r.case,t('casePick')+' · '+r.case));select.append(group);
-      }
-    } else if(kind==='evaluation') {
+    select.hidden=mode==='latest'||mode==='summary';
+    if(select.hidden)return;
+    const view=activeView();
+    if(view==='vs'){
+      option(select,ren?'teams':'cases',t(ren?'renFull':'allCases'));
+      const group=el('optgroup');group.label=t('casePick');
+      (ren?R:O).forEach(r=>option(group,r.case,t('casePick')+' · '+r.case));select.append(group);
+    }else if(view==='official'){
+      option(select,'official',t('allFinal'));
+      option(select,'points',t('renPoints'));
+    }else if(view==='officialQual'){
+      option(select,'teams',t('qualification'));
+      const qual=el('optgroup');qual.label=t('qualCases');
+      O.forEach(r=>option(qual,'q-'+r.case,t('qualCases')+' · '+r.case));select.append(qual);
+    }else if(view==='combined'){
       option(select,'questions',t('question'));option(select,'equal',t('equal'));
-      const group=el('optgroup');group.label=t('panel');
-      Object.entries(panels).forEach(([key,label])=>option(group,key,label));select.append(group);
-    } else ['quality','tokens','first','done'].forEach(k=>option(select,k,t(k)));
+    }else if(view==='panel'){
+      Object.entries(panels).forEach(([key,label])=>option(select,key,label));
+    }else ['quality','tokens','first','done'].forEach(k=>option(select,k,t(k)));
     select.value=mode;
   }
   function render(){
     heading.textContent=t('board');select.setAttribute('aria-label',t('view'));
-    search.placeholder=t('search');search.setAttribute('aria-label',t('search'));
+    const overview=orange && mode==='cases';
+    const view=activeView();
+    search.placeholder=t(overview?'caseSearch':'search');search.setAttribute('aria-label',search.placeholder);
     node.setAttribute('aria-label',t('board'));table.setAttribute('aria-label',t('board'));
     if (select.lang !== document.documentElement.lang) {
       makeOptions();
@@ -217,11 +231,14 @@
     }
     let columns, rows, intro, detail='', emphasis=2, src=source[kind];
     const history=opt && mode==='latest';
-    if(opt){
-      tabs.setAttribute('aria-label',t('category'));
-      tabButtons.forEach((b,i)=>{b.textContent=t(categories[i]);b.setAttribute('aria-pressed',String(i===viewIndex()));});
-      table.classList.toggle('history',history);
+    tabs.setAttribute('aria-label',t('category'));
+    for(const [key,button] of tabButtons){
+      button.textContent=t(key);button.setAttribute('aria-pressed',String(key===view));
     }
+    table.classList.toggle('history',history);
+    table.classList.toggle('case-overview',overview);
+    comparison.hidden=true;comparison.replaceChildren();
+    const revisedSource=source.orange.replace('readme.md','loads_vector.csv.checker1.3.0');
     if(history && ren){
       columns=['cId','finTeam','finCost','credit','newCost','dates'];emphasis=4;
       rows=R.map((r,i)=>{
@@ -235,10 +252,20 @@
       columns=['cId','oBefore','peak','oAfter','peak'];emphasis=4;
       rows=O.map(r=>[r.case,data.original[r.case][0],data.original[r.case][1].toFixed(6),r.team,Number(r.peak).toFixed(6)]);
       line(t('oBefore'),t('oAfter'));intro=t('oTimeline');
-      src=source.orange.replace('readme.md','loads_vector.csv.checker1.3.0');
+      src=revisedSource;
     }else if(ren && mode==='official'){
       columns=['rank','team','points'];rows=data.overall;
       intro=t('renOfficial');line(t('allFinal'),t('outside'));src=finalResults;
+    }else if(kind==='evaluation' && mode==='summary'){
+      const equal=new Map(data.boards.equal.map(row=>[row[0],row]));
+      columns=['qRank','approach','qScore','eRank','eScore'];
+      rows=data.boards.questions.map(([name,rank,score])=>{
+        const [,eqRank,eqScore]=equal.get(name);
+        return [rank,name,score.toFixed(4),eqRank,eqScore.toFixed(4)];
+      });
+      const us=rows.find(row=>row[1]===own);
+      line(own+' · '+t('qScore')+' '+us[2]+' · '+t('eScore')+' '+us[4],t('memFull'));
+      intro=t('mem');detail=t('memMethod');
     }else if(kind==='evaluation'){
       const results=data.boards[mode];
       const us=results.find(item=>item[0]===own);
@@ -248,7 +275,7 @@
       line(own+' · '+t('rank')+' '+us[1]+' / '+results.length,t(panel?'memPanel':'memFull'));
       intro=t('mem');detail=t('memMethod');
     }else if(kind==='support'){
-      const field=['','quality','tokens','first','done'].indexOf(mode);
+      const field=mode==='summary'?1:['','quality','tokens','first','done'].indexOf(mode);
       const raw=ranks(data.rows,field,field===1);
       const metrics=['qualityShort','tokens','first','done'];
       const order=[field-1,...[0,1,2,3].filter(i=>i!==field-1)];
@@ -257,7 +284,10 @@
         const values=[correct+'/16',...vals.map(n=>n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}))];
         return [rank,label==='Eligible originals'?t('eligible'):label,...order.map(i=>values[i])];
       });
-      line(own+' · '+t('rank')+' '+rows.find(r=>r[1]===own)[0]+' / '+rows.length,t(mode));
+      if(mode==='summary'){
+        const us=data.rows.find(r=>r[0]===own),base=data.rows.find(r=>r[0]==='Chroma K=12');
+        line(own+' '+us[1]+'/16 · '+base[0]+' '+base[1]+'/16',t('tokenSaving')+' · '+((1-us[2]/base[2])*100).toFixed(1)+'%');
+      }else line(own+' · '+t('rank')+' '+rows.find(r=>r[1]===own)[0]+' / '+rows.length,t(mode));
       intro=t('support');detail=t('supportNote');
     }else if(ren && mode==='points'){
       rows=ranks(data.teams.map(([id,pts,valid,best])=>[id,pts,valid+'/50',best]),1,true);
@@ -277,39 +307,65 @@
       columns=['rank','team','points','best','scored'];
       rows=data.teams.map(([id,rank,pts,best,valid])=>[rank,id,pts,best,valid+'/12']);
       intro=t('original');line(t('oBefore')+' · 73',t('outside'));
-    }else if(mode.startsWith('q-')){
-      const id=mode.slice(2),idx=O.findIndex(v=>v.case===id);
+    }else if(overview){
+      columns=['cId','tenconic','pub','bestTeam','delta','position'];emphasis=1;
+      rows=O.map(r=>[r.case,r.tenconic,r.reference,r.team,(Number(r.reference)-Number(r.tenconic)).toFixed(6),price(Number(r.rank))]);
+      const wins=O.filter(r=>Number(r.tenconic)<Number(r.reference)).length;
+      intro=t('comparisonNote');src=revisedSource;
+      line(own+' · '+wins+' / '+O.length+' '+t('cases'),t('oAfter'));
+    }else{
+      const id=view==='vs'?mode:mode.slice(2),idx=O.findIndex(v=>v.case===id);
       columns=['rank','team','points','overall'];
       rows=data.teams.filter(r=>Number.isInteger(r[5][idx])).map(r=>{
         const rank=r[5][idx];
         return [rank,r[0],Math.max(16-rank,0),r[1]];
       }).sort((a,b)=>a[0]-b[0]);
-      intro=t('qualNote');line(t('qualCases')+' · '+id,t('outside'));
-    }else{
-      const r=O.find(v=>v.case===mode);
-      src=src.replace('readme.md','loads_vector.csv.checker1.3.0');
-      columns=['rank','team','load','period'];
-      rows=ranks([[own,Number(r.tenconic),t('later')],[r.team,Number(r.reference),t('pub')]],1)
-        .map(([rank,id,val,label])=>[rank,id,val.toFixed(6),label]);
-      intro=t('pair');line(mode,t('position')+' · '+r.rank+' / '+price(Number(r.entries)));
+      if(view==='vs'){
+        const r=O[idx],back=el('button','← '+t('allCases'));
+        back.type='button';back.addEventListener('click',()=>{change('cases');select.focus();});
+        const top=el('div',undefined,'comparison-top');
+        top.append(el('b',id+' · '+t('oAfter')),back);
+        const scores=el('div',undefined,'comparison-values');
+        const ours=el('div'),theirs=el('div');
+        ours.append(el('span',own+' · '+t('later')),el('strong',r.tenconic));
+        theirs.append(teamLabel(r.team,true),el('strong',r.reference));
+        scores.append(ours,theirs);
+        const info=t('position')+' · '+r.rank+' / '+price(Number(r.entries))+'  ·  '+t('delta')+' '+(Number(r.reference)-Number(r.tenconic)).toFixed(6);
+        comparison.append(top,scores,el('div',info+' · '+t('lowerLoad')));comparison.hidden=false;
+        intro=t('rankScope');detail=t('qualNote');
+        line(t('oBefore')+' · '+id,t('validTeams')+' · '+rows.length+' / '+data.teams.length);
+      }else{
+        intro=t('qualNote');line(t('qualCases')+' · '+id,t('outside'));
+      }
     }
     explain.textContent=intro;note.hidden=!detail;note.textContent=detail;
     search.hidden=!opt || rows.length<6;
+    options.hidden=search.hidden && select.hidden;
     const thead=el('thead'),h=el('tr');
     for(const key of columns){const th=el('th',t(key));th.scope='col';h.append(th);}
     thead.append(h);
     const match=search.hidden?'':search.value.trim().toLowerCase();
-    const filtered=rows.filter(row=>!match||(history?[row[0],row[1],row[3]]:[row[1]]).flat().map(describe).join(' ').toLowerCase().includes(match));
-    const limited=!expanded && !match && filtered.length>8;
-    const visible=limited?filtered.slice(0,8):filtered;
+    const filtered=rows.filter(row=>{
+      const fields=overview?[row[0],row[3]]:history?[row[0],row[1],row[3]]:[row[1]];
+      return !match||fields.flat().map(describe).join(' ').toLowerCase().includes(match);
+    });
+    const collapsible=!overview && mode!=='summary' && !match && rows.length>8;
+    const visible=collapsible && !expanded?filtered.slice(0,8):filtered;
     const body=el('tbody');
     visible.forEach(row=>{
       const tr=el('tr');if(row[1]===own)tr.className='own';
       row.forEach((value,i)=>{
         const td=el('td',undefined,i===emphasis?'focus':i===0&&value<=3?'rank-top':'');
-        if(opt&&(i===1||(history&&i===3))){
+        if(overview && i===0){
+          const pick=el('button',value,'case-link');pick.type='button';
+          pick.setAttribute('aria-label',t('casePick')+' · '+value+' · '+t('qualCases'));
+          pick.addEventListener('click',()=>{
+            change(value);select.focus({preventScroll:true});node.scrollIntoView({block:'start'});
+          });
+          td.append(pick);
+        }else if(overview?i===3:opt&&(i===1||(history&&i===3))){
           td.classList.add('identity');
-          for(const id of [value].flat())td.append(teamLabel(id,history));
+          for(const id of [value].flat())td.append(teamLabel(id,history||overview));
         }else td.textContent=value;
         tr.append(td);
       });
@@ -318,14 +374,16 @@
     if(!visible.length){const tr=el('tr'),td=el('td',t('blank'));td.colSpan=columns.length;tr.append(td);body.append(tr);}
     table.replaceChildren(thead,body);
     count.textContent=visible.length+' / '+rows.length+' '+t('rows');
-    toggle.hidden=!!match||rows.length<=8;
+    toggle.hidden=!collapsible;
     toggle.setAttribute('aria-expanded',String(expanded));toggle.textContent=t(expanded?'top':'all');
     links.replaceChildren(namedLink(t('source')+' ↗',src));
     if(opt){
       if(ren){
         links.append(namedLink(t('rosters')+' ↗',directory));
         if(history)links.append(namedLink(t('june')+' ↗',updates+'2152275336'),namedLink(t('july')+' ↗',updates+'3073063348'));
-      }else if(history || viewIndex()===2){
+      }else if(view==='vs' && !overview){
+        links.append(namedLink(t('revised')+' ↗',revisedSource));
+      }else if(history || overview){
         links.append(namedLink(t('rosters')+' ↗',source.orange));
         if(history)links.append(namedLink(t('originals')+' ↗',source.orange.replace('readme.md','loads_vector.csv')));
       }
