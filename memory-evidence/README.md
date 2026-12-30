@@ -8,7 +8,17 @@ These measurements apply to this workload, hardware and model. Internal reviewer
 
 ## Leaderboard
 
-Compare all five configurations by answer and source correctness, input tokens, time to first content or completion time. Equal values share a rank. Accuracy is based on internal review of 16 questions.
+All five configurations answered the same 16 questions three times each. We ranked configurations by the number of questions with both a correct answer and a correct source. Equal counts share a rank. Lower token and latency values are better. [Explore the interactive leaderboard](https://tenconic-ai.github.io/benchmark-results/memory-evidence/) to rank by any metric.
+
+| Correctness rank | Configuration | Correct answer and source | Input tokens per call | First content (ms) | Completion (ms) |
+| ---: | :--- | ---: | ---: | ---: | ---: |
+| **1** | **Tenconic** | **15/16** | **309.25** | **163.44** | **543.25** |
+| 2 | Chroma K=12 | 14/16 | 1,083.81 | 384.49 | 897.15 |
+| 2 | Eligible originals | 14/16 | 1,097.94 | 349.17 | 853.06 |
+| 4 | Chroma K=4 | 13/16 | 646.19 | 265.11 | 759.67 |
+| 5 | Chroma K=1 | 9/16 | 364.56 | 236.92 | 549.94 |
+
+Correctness was assessed by internal reviewers. Token values average 48 calls per configuration. Latencies are means of 16 per-question medians from three runs. These results apply to this workload, hardware and model. The public aggregates alone cannot verify the answers, sources or engine execution.
 
 ## Check the numbers offline
 
