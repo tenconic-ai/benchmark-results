@@ -19,6 +19,11 @@ select,input{border:1px solid #c6d4d9;background:white;padding:8px 10px;border-r
 details{border-top:1px solid var(--border);padding:15px 23px 17px;background:#f9fcfc}summary{cursor:pointer;font-weight:650}details p{margin:10px 0}code{font-family:ui-monospace,Consolas,monospace;white-space:normal;overflow-wrap:anywhere}footer{margin:19px 0 0;color:#546875;line-height:1.6;font-size:13px}.mobile{display:none}
 @media(max-width:780px){nav button{padding:14px;flex-direction:column;align-items:start;gap:7px}nav{gap:8px}nav strong{font-size:16px}nav small{font-size:12px}main{padding-top:22px}.brand small{display:none}#stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}#stats b{font-size:17px}.inset,details,.sources{padding:15px}.row{gap:9px}h2{font-size:19px}.count{font-size:23px}header>div{height:55px}.tools{justify-content:start;margin-top:16px}#filters{width:100%;order:2}input{width:calc(50% - 4px)}#sort{max-width:calc(50% - 4px)}#mode{max-width:100%}td,th{padding:10px 12px}td:first-child,th:first-child{position:sticky;left:0;background:#f3f7f8;padding:10px 12px;box-shadow:1px 0 #d9e2e5}.mobile{display:block;font-size:12px;margin-top:8px;color:#526571}table{font-size:14px}.status{font-size:13px}.lead,#note{font-size:14px}}
 #jump{font-weight:600;white-space:nowrap;margin-left:7px}.status{line-height:1.65}#verify{scroll-margin-top:90px}
+@media(max-width:760px){
+ #leaderboard .record-tabs{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 10px}
+ #leaderboard .record-tabs button{font-size:13px}
+ #leaderboard .board-scroll table:not(.history) th{white-space:normal;min-width:76px}
+}
 </style><link rel="stylesheet" href="../assets/header.css">
 <script src="../assets/language.js"></script><link rel="stylesheet" href="../assets/standings.css?v=compare-2">
 </head>
@@ -51,6 +56,6 @@ const R=[{"case":"AS","final":"1737148","reference":"1702493","tenconic":"168690
 
 </script>
 <script src="standings.js"></script>
-<script src="../assets/standings.js?v=compare-2"></script>
+<script src="../assets/standings.js?v=renault-16"></script>
 <script src="../optimization.js"></script>
 </body></html>

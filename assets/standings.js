@@ -75,6 +75,15 @@
     support:['Five configurations on the same 16 questions. More correct answers rank higher. For tokens and timing, lower values rank higher. Tied values share a rank.','동일한 16문항에 적용한 다섯 가지 설정입니다. 정답은 많을수록, 토큰과 시간은 적을수록 상위입니다. 같은 값은 공동 순위입니다.','五种配置使用相同的 16 个问题。正确数越高越好，词元数和耗时越低越好。同值并列。','同じ16問を5設定で比較しました。正解は多いほど、トークン数と時間は少ないほど上位です。同じ値は同順位です。'],
     supportNote:['Internal review. Latency is the mean of the median time for each question over three runs. Tokens are averaged over 48 calls per configuration.','정확성은 내부에서 검토했습니다. 시간은 문항별 3회 측정의 중앙값을 평균했습니다. 토큰은 설정별 48회 평균입니다.','准确性由内部审核。每题重复三次，先取耗时中位数再求平均。输入词元数按每种配置的 48 次调用取平均。','正確性は社内で確認しました。時間は各問3回の中央値を平均し、トークン数は設定ごとに48回の平均を取りました。'],
     eligible:['Eligible originals','조건에 맞는 원문','符合条件的原文','条件を満たす原文'],
+    renCosts:['Weighted cost','가중비용','加权成本','加重コスト'],
+    renSim:['Set C points · 16 teams','C 과제 점수 · 16팀','C 组积分 · 16 支队伍','C 得点 · 16チーム'],
+    renOriginal:['Original C points','기존 C 점수','原 C 组积分','元のC得点'],
+    renScope:['Set C only · 50 cases','C 과제 50개 기준','仅限 C 组 50 例','Cの全50問のみ'],
+    renMethod:['We added Tenconic’s post-event costs to the 15 finalists’ results for Set C. Each valid result earns 15 points minus one for each strictly lower cost, down to zero. ERR scores −1 and INF scores 0. The official final also included Set X.',
+      '결선 15팀의 C 과제 결과에 텐코닉의 사후 기록을 넣어 다시 계산했습니다. 유효한 결과는 15점에서 비용이 더 낮은 팀당 1점씩 빼며 최저 0점입니다. ERR은 −1점, INF는 0점입니다. 공식 결선에는 X 과제도 포함됩니다.',
+      '把 Tenconic 的赛后成绩加入 15 支决赛队伍的 C 组结果后重新计分。每个有效结果从 15 分开始，每有一支成本更低的队伍就扣 1 分，最低 0 分。ERR 计 −1 分，INF 计 0 分。正式决赛还包括 X 组。',
+      '決勝15チームのCの結果に、Tenconicの大会後の記録を加えて再計算しました。有効な解には15点から費用がより低いチームごとに1点を引き、最低0点とします。ERRは−1点、INFは0点です。公式決勝にはXも含まれます。'],
+    renRules:['Scoring rules','채점 규정','计分规则','採点規則'],
     renFull:['Total weighted cost · 50 cases','가중비용 합계 · 50개','总加权成本 · 50 例','加重コスト合計 · 全50問'],
     renPoints:['Set C · points by team','C 세트 · 팀별 점수','C 组 · 队伍积分','Cセット · チーム別得点'],
     renCompare:['Tenconic comparison · Lower cost ranks higher. Five of 15 finalists had a numeric result on all 50 C cases. Tenconic used published information and repeated searches after the event.','텐코닉 자체 비교입니다. 비용이 낮을수록 상위입니다. 결선 15개 팀 중 50개 모두 비용이 있는 5개 팀과 대회 후 공개 자료로 반복 탐색한 텐코닉을 비교했습니다.','Tenconic 自制比较，成本越低排名越高。15 支决赛队伍中有 5 支提交了全部 50 例的有效成本。Tenconic 在赛后参考公开资料并多次搜索。','Tenconic独自の比較です。費用が低い順に、全50問で有効な費用を記録した決勝15チーム中5チームと、大会後に公開情報を用いて繰り返し探索したTenconicを掲載しています。'],
@@ -148,6 +157,38 @@
   }
   const price = n=>n.toLocaleString('en-US');
   const own = 'Tenconic';
+  // Keep the original final's 15-point ceiling when inserting the post-event entry.
+  function renaultComparison() {
+    const limit=15;
+    const ownCosts=new Map(R.map(r=>[r.case,Number(r.tenconic)]));
+    const entries=data.teams.map(([id,,,,costs])=>[id,costs]);
+    entries.push([own,data.ids.map(id=>ownCosts.get(id))]);
+    const perCase=new Map();
+    const totals=entries.map(([id])=>[id,0,id===own?'—':0,0]);
+    data.ids.forEach((id,i)=>{
+      const costs=entries.map(entry=>entry[1][i]);
+      const original=costs.slice(0,-1);
+      function points(cost,field) {
+        if(cost==='ERR')return -1;
+        if(cost==='INF')return 0;
+        if(!Number.isSafeInteger(cost) || cost<=0)throw new Error('Invalid Set C cost for '+id);
+        const better=field.filter(v=>Number.isFinite(v) && v<cost).length;
+        return Math.max(0,limit-better);
+      }
+      const result=costs.map((cost,j)=>{
+        const total=totals[j],team=total[0],valid=Number.isFinite(cost);
+        const score=points(cost,costs),before=team===own?'—':points(cost,original);
+        total[1]+=score;
+        if(team!==own)total[2]+=before;
+        if(valid)total[3]++;
+        return [team,score,before,valid?price(cost):cost];
+      });
+      perCase.set(id,ranks(result,1,true));
+    });
+    for(const row of totals)row[3]+='/'+data.ids.length;
+    return {overall:ranks(totals,1,true),perCase,limit};
+  }
+  const renBoard=ren?renaultComparison():null;
   const countryNames = new Map();
   function countryName(code) {
     const lang=window.currentLanguage();
@@ -172,13 +213,17 @@
   const finalResults='https://roadef.org/challenge/2022/en/finalresult.php';
   const updates='https://github.com/renault-iaa/challenge-roadef-2022/issues/52#issuecomment-';
   const tabs=el('div',undefined,'record-tabs'),tabButtons=[];
-  const views=ren ? [['vs','teams'],['official','official'],['latest','latest']]
+  const views=ren ? [['vs','simulation'],['official','official'],['latest','latest'],['renCosts','teams']]
     : orange ? [['vs','projected'],['officialQual','teams'],['revised','cases']]
     : kind==='evaluation' ? [['vs','summary'],['combined','questions'],['panel','locomo']]
     : [['vs','summary'],['metrics','quality']];
   let mode=views[0][1], expanded=false;
   function activeView(){
-    if(ren)return mode==='latest'?'latest':mode==='official'||mode==='points'?'official':'vs';
+    if(ren){
+      if(mode==='simulation'||mode.startsWith('sim-'))return 'vs';
+      if(mode==='official'||mode==='points')return 'official';
+      return mode==='latest'?'latest':'renCosts';
+    }
     if(orange){
       if(mode==='projected'||mode.startsWith('p-'))return 'vs';
       return mode==='teams'||mode.startsWith('q-')?'officialQual':'revised';
@@ -222,15 +267,16 @@
     select.hidden=(ren && mode==='latest')||mode==='summary';
     if(select.hidden)return;
     const view=activeView();
-    if(view==='vs' || view==='revised'){
-      if(ren)option(select,'teams',t('renFull'));
+    if(view==='vs' || view==='revised' || view==='renCosts'){
+      if(view==='renCosts')option(select,'teams',t('renFull'));
+      else if(ren)option(select,'simulation',t('renSim'));
       else if(view==='vs')option(select,'projected',t('projection'));
       else{
         option(select,'cases',t('allCases')+' · 1.3.0');
         option(select,'latest',t('publishedChanges'));
       }
       const group=el('optgroup');group.label=t('casePick');
-      const prefix=orange && view==='vs'?'p-':'';
+      const prefix=view==='vs'?(ren?'sim-':'p-'):'';
       (ren?R:O).forEach(r=>option(group,prefix+r.case,t('casePick')+' · '+r.case));select.append(group);
     }else if(view==='official'){
       option(select,'official',t('allFinal'));
@@ -321,6 +367,14 @@
         line(own+' '+us[1]+'/16 · '+base[0]+' '+base[1]+'/16',t('tokenSaving')+' · '+((1-us[2]/base[2])*100).toFixed(1)+'%');
       }else line(own+' · '+t('rank')+' '+rows.find(r=>r[1]===own)[0]+' / '+rows.length,t(mode));
       intro=t('support');detail=t('supportNote');
+    }else if(ren && view==='vs'){
+      const id=mode==='simulation'?null:mode.slice(4);
+      rows=id?renBoard.perCase.get(id):renBoard.overall;
+      columns=['projectedRank','team','projectedPts','renOriginal',id?'cost':'scored'];
+      const us=rows.find(row=>row[1]===own);
+      const max=renBoard.limit*(id?1:data.ids.length);
+      line(own+' · '+t('projectedRank')+' '+us[0]+' / '+rows.length+' · '+t('points')+' '+us[2]+' / '+max,id||t('renScope'));
+      intro=t('renMethod');detail=t('independent');
     }else if(ren && mode==='points'){
       rows=ranks(data.teams.map(([id,pts,valid,best])=>[id,pts,valid+'/50',best]),1,true);
       columns=['rank','team','points','scored','best'];intro=t('renPtsNote');
@@ -388,7 +442,8 @@
       const fields=overview?[row[0],row[3]]:history?[row[0],row[1],row[3]]:[row[1]];
       return !match||fields.flat().map(describe).join(' ').toLowerCase().includes(match);
     });
-    const collapsible=!overview && mode!=='summary' && !match && rows.length>8;
+    const showAllTeams=ren && (view==='vs' || view==='official');
+    const collapsible=!showAllTeams && !overview && mode!=='summary' && !match && rows.length>8;
     const visible=collapsible && !expanded?filtered.slice(0,8):filtered;
     const body=el('tbody');
     visible.forEach(row=>{
@@ -418,6 +473,9 @@
     links.replaceChildren(namedLink(t('source')+' ↗',src));
     if(opt){
       if(ren){
+        if(view==='vs')links.append(
+          namedLink(t('renRules')+' ↗','https://github.com/renault-iaa/challenge-roadef-2022/blob/main/Rule_Challenge_2022.pdf'),
+          namedLink(t('calc')+' ↗',base+'benchmark-results/blob/main/renault-2022/README.md#public-comparison'));
         links.append(namedLink(t('rosters')+' ↗',directory));
         if(history)links.append(namedLink(t('june')+' ↗',updates+'2152275336'),namedLink(t('july')+' ↗',updates+'3073063348'));
       }else if(view==='vs'){

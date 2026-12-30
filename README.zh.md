@@ -15,7 +15,7 @@
 
 | 研究 | 第 1 名 | 第 2 名 | 第 3 名 |
 |---|---|---|---|
-| [雷诺 2022](renault-2022/README.md#leaderboard)<br>C 组加权总成本 ↓ | **Tenconic**<br>352,575,129 | Florian Fontan, Luc Libralesso (S41)<br>361,374,029 | Cainiao (S38)<br>364,480,208 |
+| [雷诺 2022](renault-2022/README.md#leaderboard)<br>C 组模拟积分 · 16 支队伍 | **Tenconic**<br>750 | Florian Fontan, Luc Libralesso (S41)<br>675 | Cainiao (S38)<br>648 |
 | [Orange 2026](orange-2026/README.md#leaderboard)<br>模拟预选赛积分 | **Tenconic**<br>171–173 | XYDT (S33)<br>144 | Independent, University of Southern Denmark (S24)<br>129–130 |
 | [LoRR 2026](lorr-2026/README.md#leaderboard)<br>归一化得分 | **Tenconic**<br>6.223 | No Man's Sky<br>5.082 | Trzy Kwaterki<br>4.981 |
 | [用户记忆](memory-evaluation/README.md#leaderboard)<br>按题量加权的得分 | MemOS<br>63.2854 | **Tenconic**<br>63.1416 | EverOS<br>61.9178 |

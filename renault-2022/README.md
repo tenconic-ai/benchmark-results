@@ -1,6 +1,6 @@
 # Renault · Truck loading, Set C
 
-[Open the interactive leaderboard](https://tenconic-ai.github.io/benchmark-results/renault-2022/) · [All studies](../README.md) · [Case results](renault.csv) · [Reviewer guide](REVIEW.md)
+[Open the interactive leaderboard](https://tenconic-ai.github.io/benchmark-results/renault-2022/) · [All studies](../README.md) · [Recalculate the points](#public-comparison) · [Case results](renault.csv) · [Reviewer guide](REVIEW.md)
 
 Tenconic reported a lower weighted cost in all 50 cases against the cited public tables through 15 July 2025. The total fell from 354,934,739 to 352,575,129, a decrease of 0.6648%.
 
@@ -8,20 +8,30 @@ Tenconic selected one plan per case after repeated searches with public informat
 
 ## Leaderboard
 
-### Tenconic comparison · 50 Set C cases
+### Tenconic comparison · simulated Set C points for 16 teams
 
-We ranked entries by total weighted cost, lowest first. Only five of the 15 finalists reported numeric costs for all 50 cases. The table compares their **official final costs** with Tenconic’s post-event results. Tenconic used different time and search conditions and has no official rank.
+Tenconic scored **750 out of 750** in this **unofficial Set C comparison**. We added its post-event results to the 15 finalists’ costs and recalculated every team’s points across 50 cases. The official final also included 105 Set X cases.
 
-| Comparison order | Entry | Total weighted cost | Cases with a cost | Period |
-| ---: | --- | ---: | ---: | --- |
-| **1** | **Tenconic** | **352,575,129** | **50/50** | **Post-event** |
-| 2 | S41 · Florian Fontan, Luc Libralesso | 361,374,029 | 50/50 | Official final |
-| 3 | S38 · Cainiao | 364,480,208 | 50/50 | Official final |
-| 4 | S40 · UHA - IRIMAS | 374,169,702 | 50/50 | Official final |
-| 5 | S47 · ORTEC | 377,930,840 | 50/50 | Official final |
-| 6 | S50 · Université de Tours | 476,304,936 | 50/50 | Official final |
+We kept the 15-point ceiling from the [final workbook](https://roadef.org/challenge/2022/en/results_final_phase.xlsx). Under [section 2.5 of the rules](https://github.com/renault-iaa/challenge-roadef-2022/blob/main/Rule_Challenge_2022.pdf), a valid result earns `max(0, 15 − number of strictly lower valid costs)` points. Ties earn equal points. ERR earns −1 and INF earns 0. The original column gives each finalist’s Set C subtotal before adding Tenconic.
 
-The **latest cited minima** total **354,934,739** across the 50 cases, compared with Tenconic’s **352,575,129** (0.6648% lower). This baseline takes the minimum available for each case from the [final results workbook](https://roadef.org/challenge/2022/en/results_final_phase.xlsx), the [June 2024 update](https://github.com/renault-iaa/challenge-roadef-2022/issues/52#issuecomment-2152275336), and the [July 2025 update](https://github.com/renault-iaa/challenge-roadef-2022/issues/52#issuecomment-3073063348). The minimum can come from a different team on each case, so this total has no team rank. The 2025 update identifies only the reporting account. The final-only minimum totals **359,135,636**.
+| Simulated rank | ID | Team or affiliation | Simulated C points | Original C points |
+| ---: | --- | --- | ---: | ---: |
+| **1** | — | **Tenconic** | **750** | — |
+| 2 | S41 | Florian Fontan, Luc Libralesso | 675 | 725 |
+| 3 | S38 | Cainiao | 648 | 698 |
+| 4 | S47 | ORTEC | 556 | 606 |
+| 5 | S40 | UHA - IRIMAS | 521 | 571 |
+| 6 | S30 | Guillaume Crognier, Victor Kani | 491 | 539 |
+| 7 | J31 | Erasmus University Rotterdam | 362 | 410 |
+| 8 | S46 | Universidad de Castilla-La Mancha · Universitat de Valencia | 335 | 369 |
+| 9 | S43 | University College Cork · Munster Technological University | 293 | 336 |
+| 10 | J35 | Czech Technical University in Prague | 278 | 325 |
+| 11 | S50 | Université de Tours | 260 | 310 |
+| 12 | S37 | School of Engineering, Polytechnic of Porto · Universidade do Minho · Universidade Federal de Alfenas | 169 | 215 |
+| 13 | S26 | IRIMAS, University of Haute Alsace | 152 | 180 |
+| 14 | J48 | Bielefeld University | 122 | 147 |
+| 15 | S45 | 4colors Research Ltd | 77 | 120 |
+| 16 | S22 | ESG-UQÀM · HEC Montréal | 13 | 32 |
 
 ### Official final · all cases
 
@@ -44,6 +54,10 @@ This is the [organizers’ overall final ranking](https://roadef.org/challenge/2
 | 13 | J48 | Bielefeld University | 520 | 147 | 25/50 |
 | 14 | S45 | 4colors Research Ltd | 282 | 120 | 43/50 |
 | 15 | S22 | ESG-UQÀM · HEC Montréal | 56 | 32 | 19/50 |
+
+### Latest cited records · 50 Set C cases
+
+The **latest cited minima** total **354,934,739** across the 50 cases, compared with Tenconic’s **352,575,129** (0.6648% lower). This baseline takes the minimum available for each case from the [final results workbook](https://roadef.org/challenge/2022/en/results_final_phase.xlsx), the [June 2024 update](https://github.com/renault-iaa/challenge-roadef-2022/issues/52#issuecomment-2152275336), and the [July 2025 update](https://github.com/renault-iaa/challenge-roadef-2022/issues/52#issuecomment-3073063348). The minimum can come from a different team on each case, so this total has no team rank. The 2025 update identifies only the reporting account. The final-only minimum totals **359,135,636**.
 
 <details>
 <summary>All 50 Set C cases · final minimum, latest cited minimum, Tenconic</summary>
@@ -106,6 +120,19 @@ The final and cited columns give the **lowest cost for each case** across the co
 
 </details>
 
+### Total weighted cost · 50 Set C cases
+
+We ranked entries by total weighted cost, lowest first. Only five of the 15 finalists reported numeric costs for all 50 cases. The table compares their **official final costs** with Tenconic’s post-event results. Tenconic used different time and search conditions and has no official rank.
+
+| Comparison order | Entry | Total weighted cost | Cases with a cost | Period |
+| ---: | --- | ---: | ---: | --- |
+| **1** | **Tenconic** | **352,575,129** | **50/50** | **Post-event** |
+| 2 | S41 · Florian Fontan, Luc Libralesso | 361,374,029 | 50/50 | Official final |
+| 3 | S38 · Cainiao | 364,480,208 | 50/50 | Official final |
+| 4 | S40 · UHA - IRIMAS | 374,169,702 | 50/50 | Official final |
+| 5 | S47 · ORTEC | 377,930,840 | 50/50 | Official final |
+| 6 | S50 · Université de Tours | 476,304,936 | 50/50 | Official final |
+
 ## Worked example
 
 **Renault C / AS** — The [final table](https://roadef.org/challenge/2022/en/finalresult.php) gives 1,737,148. The [June 2024 update](https://github.com/renault-iaa/challenge-roadef-2022/issues/52#issuecomment-2152275336) gives 1,730,211. The [July 2025 update](https://github.com/renault-iaa/challenge-roadef-2022/issues/52#issuecomment-3073063348) gives 1,702,493. Our plan scores 1,686,902. The difference from the lowest cited value is **15,591**.
@@ -114,6 +141,18 @@ We take the lowest available value per case, including the final result. On ties
 
 ## Public comparison
 
-From this directory, use Python 3.10 or later with internet access to run `python verify_renault.py`. The script retrieves public references and checks the comparison in the CSV. It does not transmit local files.
+Save [verify_renault.py](https://raw.githubusercontent.com/tenconic-ai/benchmark-results/main/renault-2022/verify_renault.py) and [renault.csv](https://raw.githubusercontent.com/tenconic-ai/benchmark-results/main/renault-2022/renault.csv) in one folder. From that folder, run the following with Python 3.10 or later. No extra packages are needed.
+
+```sh
+python verify_renault.py
+```
+
+The script retrieves the public final table, the two cited updates and the organizers’ workbook. It checks the 50 published comparisons, reproduces the 750 original Set C point awards and recalculates the 16-team ranking. The first three totals should be **Tenconic 750**, **S41 675** and **S38 648**. No local files are sent.
+
+To recalculate only the ranking offline, save the [organizers’ workbook](https://roadef.org/challenge/2022/en/results_final_phase.xlsx) in the same folder and run the following. This skips the online reference checks.
+
+```sh
+python verify_renault.py --ranking-only --workbook results_final_phase.xlsx
+```
 
 The public check cannot confirm feasibility or the reported candidate cost. Independent rescoring requires access to the private plans. The [reviewer guide](REVIEW.md) describes that process.

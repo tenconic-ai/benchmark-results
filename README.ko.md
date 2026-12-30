@@ -15,7 +15,7 @@
 
 | 연구 | 1위 | 2위 | 3위 |
 |---|---|---|---|
-| [르노 2022](renault-2022/README.md#leaderboard)<br>C 과제 총 가중비용 ↓ | **Tenconic**<br>352,575,129 | Florian Fontan, Luc Libralesso (S41)<br>361,374,029 | Cainiao (S38)<br>364,480,208 |
+| [르노 2022](renault-2022/README.md#leaderboard)<br>C 과제 모의 점수 · 16팀 | **Tenconic**<br>750 | Florian Fontan, Luc Libralesso (S41)<br>675 | Cainiao (S38)<br>648 |
 | [오렌지 2026](orange-2026/README.md#leaderboard)<br>예선 모의 점수 | **Tenconic**<br>171–173 | XYDT (S33)<br>144 | Independent, University of Southern Denmark (S24)<br>129–130 |
 | [LoRR 2026](lorr-2026/README.md#leaderboard)<br>정규화 점수 | **Tenconic**<br>6.223 | No Man's Sky<br>5.082 | Trzy Kwaterki<br>4.981 |
 | [사용자 메모리](memory-evaluation/README.md#leaderboard)<br>문항 수 가중 점수 | MemOS<br>63.2854 | **Tenconic**<br>63.1416 | EverOS<br>61.9178 |
